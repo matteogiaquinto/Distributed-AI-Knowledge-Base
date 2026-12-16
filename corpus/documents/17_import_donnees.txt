@@ -1,0 +1,6 @@
+Document : Import des relevés CSV
+Statut : En vigueur | Révision : 2026-11-01
+
+Le fichier d'import est un CSV encodé en UTF-8 avec une ligne d'en-tête. Il contient les colonnes site, date, valeur et unite. La date suit le format AAAA-MM-JJ. L'unité de volume autorisée pour les exemples de ce corpus est m3.
+
+Chaque ligne correspond à un relevé pour un site et une date. Avant l'import, le client contrôle les doublons et les valeurs manquantes. Rive rejette les lignes dont la date ne respecte pas le format attendu ; l'équipe opérations peut demander un fichier corrigé.

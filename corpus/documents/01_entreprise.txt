@@ -1,0 +1,6 @@
+Document : Présentation de Clairrive SA
+Statut : En vigueur | Révision : 2026-11-01
+
+Clairrive SA est une entreprise fictive de neuf personnes basée à Fribourg. Elle aide de petites structures à suivre leur consommation d'eau grâce à un tableau de bord nommé Rive. Clairrive vend l'accès au logiciel et accompagne les clients pendant leur mise en route. Elle ne vend pas de compteurs et n'installe pas de matériel.
+
+L'équipe comprend la direction, les opérations clients, le développement et la sécurité. La langue interne de référence est le français ; certains supports clients sont traduits en allemand. Les noms et adresses du corpus sont fictifs.

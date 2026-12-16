@@ -1,0 +1,6 @@
+Document : Projet fictif Rivière — préparation de réunion
+Statut : En vigueur | Révision : 2026-11-20
+
+Pour préparer la séance du 8 décembre avec Atelier du Parc, Noé Besson doit confirmer les noms des sites et la personne administratrice côté client. Inès Favre présentera l'activation de l'authentification multifacteur pour les comptes concernés.
+
+Les questions ouvertes sont l'identité de l'administrateur client et la date réelle de réception du premier fichier. Au 20 novembre 2026, aucune réception de fichier n'est confirmée dans cette note.

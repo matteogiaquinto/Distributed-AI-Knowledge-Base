@@ -1,0 +1,6 @@
+Document : Mise en route d'un nouveau client
+Statut : En vigueur | Révision : 2026-10-15
+
+La mise en route commence après signature de l'offre et désignation d'un administrateur côté client. Les opérations clients planifient une séance de lancement, recueillent la liste des sites et expliquent le format d'import des relevés.
+
+Avant ouverture du compte, le client vérifie l'exactitude des noms de site. À la fin de la mise en route, un membre des opérations vérifie avec l'administrateur qu'un premier relevé est visible. Noé Besson suit le dossier jusqu'à cette vérification.

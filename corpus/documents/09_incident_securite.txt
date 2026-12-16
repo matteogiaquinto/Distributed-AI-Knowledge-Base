@@ -1,0 +1,6 @@
+Document : Signaler un incident de sécurité
+Statut : En vigueur | Révision : 2026-11-10
+
+Une perte d'ordinateur, un message suspect ou la divulgation d'un secret doit être signalé sans attendre à securite@clairrive.example. Décrire les faits observés, l'heure approximative et les systèmes concernés. Ne pas transmettre de mot de passe dans le signalement.
+
+Si une session paraît compromise, déconnecter l'appareil du réseau lorsque cela peut être fait sans détruire d'éléments utiles, puis attendre les instructions de l'équipe sécurité. Ne pas annoncer une cause ou une résolution au client avant validation.

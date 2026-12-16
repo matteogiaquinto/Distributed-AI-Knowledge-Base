@@ -1,0 +1,484 @@
+{
+  "records": [
+    {
+      "id": "version:e19e53789b3055fbfb2d4d7d271b236e",
+      "name": "24_glossaire.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Glossaire Clairrive\nStatut : En vigueur | Révision : 2026-11-01\n\nDans ce corpus, Rive désigne le logiciel fictif de suivi de consommation d'eau. Un site est un lieu suivi par un client dans Rive. Un relevé est une valeur de consommation associée à un site, à une date et à une unité.\n\nLe travail à domicile et le télétravail désignent la même pratique dans les questions internes. Une mise en route client correspond à la phase d'intégration après la signature de l'offre. P1, P2 et P3 sont des catégories d'incident, pas des noms d'offres.\n",
+      "text_bytes": 569,
+      "payload_bytes": 38864,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:04fd3d81f44d19597b469166e906c101",
+      "name": "23_regles_recherche.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Guide interne de recherche documentaire\nStatut : En vigueur | Révision : 2026-11-20\n\nLorsqu'une question porte sur une règle interne, consulter la version en vigueur à la date demandée et mentionner le titre de la source. Une règle historique ne doit pas être présentée comme la règle actuelle sans préciser sa période de validité.\n\nSi aucune source ne permet de répondre, indiquer que l'information est absente. Ne pas déduire un tarif, un délai de résolution ou une approbation à partir d'un objectif interne.\n",
+      "text_bytes": 540,
+      "payload_bytes": 38796,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:9fb63d43aca646e33d001db3b931520f",
+      "name": "22_reunion_riviere.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Projet fictif Rivière — préparation de réunion\nStatut : En vigueur | Révision : 2026-11-20\n\nPour préparer la séance du 8 décembre avec Atelier du Parc, Noé Besson doit confirmer les noms des sites et la personne administratrice côté client. Inès Favre présentera l'activation de l'authentification multifacteur pour les comptes concernés.\n\nLes questions ouvertes sont l'identité de l'administrateur client et la date réelle de réception du premier fichier. Au 20 novembre 2026, aucune réception de fichier n'est confirmée dans cette note.\n",
+      "text_bytes": 570,
+      "payload_bytes": 38876,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:2ae2c16c49627c229ec4eda173c8e3b8",
+      "name": "21_projet_riviere.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Projet fictif Rivière — note de lancement\nStatut : En vigueur | Révision : 2026-11-12\n\nLe projet Rivière concerne la mise en route d'un client fictif nommé Atelier du Parc. L'offre choisie est Rive Équipe. Le client prévoit trois sites : Nord, Centre et Sud. La séance de lancement est fixée au 8 décembre 2026.\n\nNoé Besson coordonne la mise en route côté Clairrive. La première livraison de données est attendue au format CSV le 4 décembre 2026. Les dates sont des jalons prévus, pas la confirmation que les actions ont été réalisées.\n",
+      "text_bytes": 569,
+      "payload_bytes": 38872,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:19050456babfade600e2dfa3cf67640c",
+      "name": "20_objectifs.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Indicateurs internes\nStatut : En vigueur | Révision : 2026-11-01\n\nClairrive suit chaque mois le nombre de nouveaux comptes clients, les demandes de support reçues et le nombre de demandes auxquelles un accusé de réception a été envoyé dans les huit heures ouvrées. Ces indicateurs servent à organiser le travail ; ils ne constituent pas des engagements contractuels.\n\nLa disponibilité du service est calculée à partir des mesures de supervision sur le mois civil. Les périodes de maintenance ne sont pas automatiquement exclues du calcul interne.\n",
+      "text_bytes": 571,
+      "payload_bytes": 38872,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:6f4fef42c76ce780aa082c20b34f88e6",
+      "name": "18_export.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Export des relevés\nStatut : En vigueur | Révision : 2026-11-01\n\nUn administrateur client peut télécharger les relevés au format CSV depuis les paramètres du compte. L'export contient le site, la date, la valeur et l'unité. Il ne contient pas les mots de passe ni les jetons de connexion.\n\nLe client est responsable de protéger les fichiers exportés et de les conserver selon ses propres règles. Pour les données qui ne figurent pas dans l'export standard, contacter support@clairrive.example.\n",
+      "text_bytes": 515,
+      "payload_bytes": 38716,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:1ed1790c3c48452d1aec569b562c275e",
+      "name": "17_import_donnees.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Import des relevés CSV\nStatut : En vigueur | Révision : 2026-11-01\n\nLe fichier d'import est un CSV encodé en UTF-8 avec une ligne d'en-tête. Il contient les colonnes site, date, valeur et unite. La date suit le format AAAA-MM-JJ. L'unité de volume autorisée pour les exemples de ce corpus est m3.\n\nChaque ligne correspond à un relevé pour un site et une date. Avant l'import, le client contrôle les doublons et les valeurs manquantes. Rive rejette les lignes dont la date ne respecte pas le format attendu ; l'équipe opérations peut demander un fichier corrigé.\n",
+      "text_bytes": 585,
+      "payload_bytes": 38916,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:6eb7a024f9b8cef1c3ad3cbce6adfbe3",
+      "name": "16_integration_client.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Mise en route d'un nouveau client\nStatut : En vigueur | Révision : 2026-10-15\n\nLa mise en route commence après signature de l'offre et désignation d'un administrateur côté client. Les opérations clients planifient une séance de lancement, recueillent la liste des sites et expliquent le format d'import des relevés.\n\nAvant ouverture du compte, le client vérifie l'exactitude des noms de site. À la fin de la mise en route, un membre des opérations vérifie avec l'administrateur qu'un premier relevé est visible. Noé Besson suit le dossier jusqu'à cette vérification.\n",
+      "text_bytes": 594,
+      "payload_bytes": 38944,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:2ddbe6fdfc99cd68555fec73041951b5",
+      "name": "15_communication_incident.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Communication pendant un incident P1\nStatut : En vigueur | Révision : 2026-11-01\n\nPour un incident P1, l'équipe opérations prépare un premier message aux clients concernés après confirmation de l'impact par la personne technique en charge. Le message décrit les fonctionnalités touchées et indique l'heure de la prochaine mise à jour prévue.\n\nLe point de situation est révisé au moins toutes les 60 minutes pendant les heures de support, même si la cause n'est pas encore connue. L'équipe ne promet pas de retour à la normale avant estimation validée par la personne technique responsable.\n",
+      "text_bytes": 618,
+      "payload_bytes": 39012,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:2f47d680fb6c474d0f1de099eaae1354",
+      "name": "14_priorites_incident.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Priorités des incidents de service\nStatut : En vigueur | Révision : 2026-11-01\n\nUn incident P1 correspond à une indisponibilité complète de Rive pour tous les clients ou à une exposition confirmée de données. La personne d'astreinte technique prévient immédiatement la direction et l'équipe sécurité si des données sont en cause.\n\nUn incident P2 touche une fonction importante ou plusieurs clients, mais le service reste partiellement utilisable. Un défaut mineur sans impact sur le travail principal est classé P3. Les niveaux de priorité décrivent l'impact ; ils ne promettent pas de délai de résolution.\n",
+      "text_bytes": 638,
+      "payload_bytes": 39060,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:c6b7fa699748d061486aec6ee1978f44",
+      "name": "13_support.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Traitement des demandes d'assistance\nStatut : En vigueur | Révision : 2026-11-01\n\nLes demandes clients arrivent à support@clairrive.example. Elles sont prises en charge du lundi au vendredi, de 09 h 00 à 17 h 00, heure suisse, hors jours fériés à Fribourg. Noé Besson attribue chaque demande à la personne compétente.\n\nL'objectif interne est d'accuser réception dans un délai de huit heures ouvrées. Cet objectif n'est pas une garantie contractuelle de résolution. En dehors des heures de service, le compteur reprend au prochain créneau ouvré.\n",
+      "text_bytes": 571,
+      "payload_bytes": 38868,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:ba6073549d9914815be822f30de53b1f",
+      "name": "12_offres.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Offres Rive\nStatut : En vigueur | Révision : 2026-10-01\n\nRive Essentiel inclut un site et jusqu'à cinq comptes utilisateurs. Rive Équipe inclut jusqu'à cinq sites et vingt comptes utilisateurs. Les deux offres comprennent l'export CSV et l'assistance par courrier électronique.\n\nLe tarif et la durée du contrat sont indiqués dans l'offre signée par chaque client. La présente fiche décrit les capacités des offres ; elle ne fixe pas un prix universel et ne remplace pas les conditions contractuelles.\n",
+      "text_bytes": 523,
+      "payload_bytes": 38740,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:f65a74baf849fa4740ab39972056a6ff",
+      "name": "11_donnees_clients.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Données clients et export\nStatut : En vigueur | Révision : 2026-11-01\n\nRive stocke les relevés transmis par le client, le nom des sites et les comptes des utilisateurs autorisés. Clairrive n'a pas besoin de numéros de carte bancaire pour afficher les tableaux de bord. Les clients ne doivent pas ajouter de données de santé dans les champs de commentaire.\n\nUn client administrateur peut demander un export CSV depuis les paramètres du compte. Les relevés du site y figurent avec leur date et leur unité. Pour une demande de suppression, l'équipe opérations vérifie l'identité du demandeur et transmet le dossier à la direction.\n",
+      "text_bytes": 654,
+      "payload_bytes": 39100,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:e4d5c083b81fdedad9f14d9543841a84",
+      "name": "07_acces.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Accès aux services internes\nStatut : En vigueur | Révision : 2026-11-01\n\nTout accès à un service interne requiert un compte individuel. L'authentification multifacteur est obligatoire pour la messagerie et le dépôt de code. Les comptes partagés ne doivent pas être utilisés pour ces deux services.\n\nUne demande d'accès indique le service, la raison professionnelle et la date de fin prévue si l'accès est temporaire. Inès Favre ou l'équipe sécurité confirme l'accès après validation du responsable concerné. Un départ doit être signalé avant la date de fin afin de retirer les accès.\n",
+      "text_bytes": 618,
+      "payload_bytes": 38992,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:c494194d8a8aaec6d81525db0208894f",
+      "name": "06_achats.txt",
+      "node": "knowledge@node-a",
+      "text": "Document : Achats et matériel\nStatut : En vigueur | Révision : 2026-11-01\n\nUn achat de matériel jusqu'à 200 CHF doit être validé par le responsable d'équipe avant commande. Au-delà de 200 CHF, l'accord préalable de Maya Rochat est nécessaire. Le prix considéré est le montant total de la commande, hors frais de livraison.\n\nL'ordinateur professionnel reste la propriété de Clairrive. Toute perte doit être déclarée immédiatement à l'équipe sécurité, même si une recherche est en cours.\n",
+      "text_bytes": 509,
+      "payload_bytes": 38700,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:04fd3d81f44d19597b469166e906c101",
+      "name": "23_regles_recherche.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Guide interne de recherche documentaire\nStatut : En vigueur | Révision : 2026-11-20\n\nLorsqu'une question porte sur une règle interne, consulter la version en vigueur à la date demandée et mentionner le titre de la source. Une règle historique ne doit pas être présentée comme la règle actuelle sans préciser sa période de validité.\n\nSi aucune source ne permet de répondre, indiquer que l'information est absente. Ne pas déduire un tarif, un délai de résolution ou une approbation à partir d'un objectif interne.\n",
+      "text_bytes": 540,
+      "payload_bytes": 38796,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:2ae2c16c49627c229ec4eda173c8e3b8",
+      "name": "21_projet_riviere.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Projet fictif Rivière — note de lancement\nStatut : En vigueur | Révision : 2026-11-12\n\nLe projet Rivière concerne la mise en route d'un client fictif nommé Atelier du Parc. L'offre choisie est Rive Équipe. Le client prévoit trois sites : Nord, Centre et Sud. La séance de lancement est fixée au 8 décembre 2026.\n\nNoé Besson coordonne la mise en route côté Clairrive. La première livraison de données est attendue au format CSV le 4 décembre 2026. Les dates sont des jalons prévus, pas la confirmation que les actions ont été réalisées.\n",
+      "text_bytes": 569,
+      "payload_bytes": 38872,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:b342e3cf29deaa267a5824691256548b",
+      "name": "19_livraison.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Mise en production du logiciel\nStatut : En vigueur | Révision : 2026-10-25\n\nUne modification du logiciel est relue par une deuxième personne avant sa mise en production. Les tests automatiques du dépôt doivent réussir, et la personne qui pilote la livraison vérifie les notes de changement.\n\nLes mises en production ordinaires ont lieu le mardi ou le jeudi avant 15 h 00, heure suisse. Une correction urgente peut suivre un autre horaire avec accord du responsable technique. Un retour arrière est préparé avant chaque mise en production.\n",
+      "text_bytes": 559,
+      "payload_bytes": 38840,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:1ed1790c3c48452d1aec569b562c275e",
+      "name": "17_import_donnees.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Import des relevés CSV\nStatut : En vigueur | Révision : 2026-11-01\n\nLe fichier d'import est un CSV encodé en UTF-8 avec une ligne d'en-tête. Il contient les colonnes site, date, valeur et unite. La date suit le format AAAA-MM-JJ. L'unité de volume autorisée pour les exemples de ce corpus est m3.\n\nChaque ligne correspond à un relevé pour un site et une date. Avant l'import, le client contrôle les doublons et les valeurs manquantes. Rive rejette les lignes dont la date ne respecte pas le format attendu ; l'équipe opérations peut demander un fichier corrigé.\n",
+      "text_bytes": 585,
+      "payload_bytes": 38916,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:2ddbe6fdfc99cd68555fec73041951b5",
+      "name": "15_communication_incident.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Communication pendant un incident P1\nStatut : En vigueur | Révision : 2026-11-01\n\nPour un incident P1, l'équipe opérations prépare un premier message aux clients concernés après confirmation de l'impact par la personne technique en charge. Le message décrit les fonctionnalités touchées et indique l'heure de la prochaine mise à jour prévue.\n\nLe point de situation est révisé au moins toutes les 60 minutes pendant les heures de support, même si la cause n'est pas encore connue. L'équipe ne promet pas de retour à la normale avant estimation validée par la personne technique responsable.\n",
+      "text_bytes": 618,
+      "payload_bytes": 39012,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:5ccdff3f5991976fd14794ed28d9160d",
+      "name": "10_sauvegardes.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Sauvegardes de Rive\nStatut : En vigueur | Révision : 2026-10-20\n\nLes données de production de Rive sont sauvegardées chaque nuit à 02 h 00, heure suisse. Les sauvegardes quotidiennes sont conservées pendant 30 jours. Une copie mensuelle est conservée pendant 12 mois. Ces durées concernent les sauvegardes, pas la durée de conservation des données client dans l'application.\n\nL'équipe technique teste une restauration au moins une fois par trimestre et consigne la date et le résultat dans le registre interne. Une copie répliquée du service n'est pas considérée comme une sauvegarde indépendante.\n",
+      "text_bytes": 625,
+      "payload_bytes": 39016,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:4ec818215b0f8d984c03c863a9c81da7",
+      "name": "09_incident_securite.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Signaler un incident de sécurité\nStatut : En vigueur | Révision : 2026-11-10\n\nUne perte d'ordinateur, un message suspect ou la divulgation d'un secret doit être signalé sans attendre à securite@clairrive.example. Décrire les faits observés, l'heure approximative et les systèmes concernés. Ne pas transmettre de mot de passe dans le signalement.\n\nSi une session paraît compromise, déconnecter l'appareil du réseau lorsque cela peut être fait sans détruire d'éléments utiles, puis attendre les instructions de l'équipe sécurité. Ne pas annoncer une cause ou une résolution au client avant validation.\n",
+      "text_bytes": 632,
+      "payload_bytes": 39044,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:9978ea32e84a781a1da33b81ecb887dd",
+      "name": "08_mots_de_passe.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Mots de passe et secrets\nStatut : En vigueur | Révision : 2026-09-01\n\nLes mots de passe de Clairrive sont créés et conservés dans le gestionnaire de secrets approuvé par l'équipe sécurité. Il est interdit de copier un mot de passe ou un jeton d'accès dans un ticket client, un document partagé ou un dépôt de code.\n\nSi un secret apparaît accidentellement dans un document ou un message, prévenir immédiatement securite@clairrive.example. L'équipe sécurité évalue sa révocation et sa rotation ; supprimer le message seul ne suffit pas à traiter l'incident.\n",
+      "text_bytes": 588,
+      "payload_bytes": 38920,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:4c0d819c30d83d89b849f5950d363137",
+      "name": "05_frais.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Frais professionnels et remboursement\nStatut : En vigueur | Révision : 2026-09-15\n\nPour les déplacements professionnels autorisés en Suisse, Clairrive rembourse le billet de transport public en deuxième classe sur présentation du justificatif. Un repas pris lors d'un déplacement d'une journée peut être remboursé jusqu'à 25 CHF, justificatif compris.\n\nLa note de frais est transmise à operations@clairrive.example au plus tard le cinquième jour ouvré du mois suivant. Les achats de matériel informatique suivent la procédure d'achat, pas cette procédure de repas.\n",
+      "text_bytes": 592,
+      "payload_bytes": 38920,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:4003c8d73a79367dc596b095731c2be9",
+      "name": "04_conges.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Demander un congé\nStatut : En vigueur | Révision : 2026-10-01\n\nPour une absence planifiée d'au moins trois jours ouvrés, envoyer une demande au responsable au moins trois semaines à l'avance. Une absence planifiée d'un ou deux jours est demandée au moins cinq jours ouvrés à l'avance. La demande indique les dates et la personne qui reprend les dossiers urgents.\n\nLe congé est considéré comme approuvé uniquement après confirmation du responsable. Une maladie ou une urgence imprévisible ne suit pas ce délai : prévenir son responsable dès que possible.\n",
+      "text_bytes": 583,
+      "payload_bytes": 38900,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:b0d5d1308e83c3c87462261217fc4ebb",
+      "name": "03_teletravail.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Organisation du télétravail\nStatut : En vigueur | Révision : 2026-10-01\n\nLes membres de l'équipe peuvent travailler à distance jusqu'à deux jours par semaine, en accord avec leur responsable. Le mardi est le jour commun au bureau de Fribourg. Les deux jours de travail à distance ne se reportent pas sur la semaine suivante.\n\nUne présence sur site peut être demandée pour une visite client ou un atelier préparé à l'avance. Les situations individuelles particulières sont discutées avec la direction ; cette règle ne garantit pas une autorisation automatique.\n",
+      "text_bytes": 587,
+      "payload_bytes": 38916,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:aae0f394962ddfca97d3c7cd6ca9c91d",
+      "name": "02_organisation.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Rôles et personnes de référence\nStatut : En vigueur | Révision : 2026-11-01\n\nMaya Rochat dirige Clairrive et approuve les dépenses exceptionnelles. Noé Besson coordonne les opérations clients ; il attribue les demandes et suit les mises en route. Inès Favre est responsable de la sécurité et des accès. Léo Marchand coordonne le développement du produit Rive.\n\nUne personne de référence peut être absente. En son absence, les demandes de sécurité vont à l'adresse collective securite@clairrive.example. Pour le suivi client, utiliser operations@clairrive.example plutôt qu'une adresse personnelle.\n",
+      "text_bytes": 629,
+      "payload_bytes": 39028,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:ad701b6db7dbdae26c1b1068f406ca57",
+      "name": "01_entreprise.txt",
+      "node": "knowledge@node-b",
+      "text": "Document : Présentation de Clairrive SA\nStatut : En vigueur | Révision : 2026-11-01\n\nClairrive SA est une entreprise fictive de neuf personnes basée à Fribourg. Elle aide de petites structures à suivre leur consommation d'eau grâce à un tableau de bord nommé Rive. Clairrive vend l'accès au logiciel et accompagne les clients pendant leur mise en route. Elle ne vend pas de compteurs et n'installe pas de matériel.\n\nL'équipe comprend la direction, les opérations clients, le développement et la sécurité. La langue interne de référence est le français ; certains supports clients sont traduits en allemand. Les noms et adresses du corpus sont fictifs.\n",
+      "text_bytes": 670,
+      "payload_bytes": 39136,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:e19e53789b3055fbfb2d4d7d271b236e",
+      "name": "24_glossaire.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Glossaire Clairrive\nStatut : En vigueur | Révision : 2026-11-01\n\nDans ce corpus, Rive désigne le logiciel fictif de suivi de consommation d'eau. Un site est un lieu suivi par un client dans Rive. Un relevé est une valeur de consommation associée à un site, à une date et à une unité.\n\nLe travail à domicile et le télétravail désignent la même pratique dans les questions internes. Une mise en route client correspond à la phase d'intégration après la signature de l'offre. P1, P2 et P3 sont des catégories d'incident, pas des noms d'offres.\n",
+      "text_bytes": 569,
+      "payload_bytes": 38864,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:9fb63d43aca646e33d001db3b931520f",
+      "name": "22_reunion_riviere.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Projet fictif Rivière — préparation de réunion\nStatut : En vigueur | Révision : 2026-11-20\n\nPour préparer la séance du 8 décembre avec Atelier du Parc, Noé Besson doit confirmer les noms des sites et la personne administratrice côté client. Inès Favre présentera l'activation de l'authentification multifacteur pour les comptes concernés.\n\nLes questions ouvertes sont l'identité de l'administrateur client et la date réelle de réception du premier fichier. Au 20 novembre 2026, aucune réception de fichier n'est confirmée dans cette note.\n",
+      "text_bytes": 570,
+      "payload_bytes": 38876,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:19050456babfade600e2dfa3cf67640c",
+      "name": "20_objectifs.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Indicateurs internes\nStatut : En vigueur | Révision : 2026-11-01\n\nClairrive suit chaque mois le nombre de nouveaux comptes clients, les demandes de support reçues et le nombre de demandes auxquelles un accusé de réception a été envoyé dans les huit heures ouvrées. Ces indicateurs servent à organiser le travail ; ils ne constituent pas des engagements contractuels.\n\nLa disponibilité du service est calculée à partir des mesures de supervision sur le mois civil. Les périodes de maintenance ne sont pas automatiquement exclues du calcul interne.\n",
+      "text_bytes": 571,
+      "payload_bytes": 38872,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:b342e3cf29deaa267a5824691256548b",
+      "name": "19_livraison.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Mise en production du logiciel\nStatut : En vigueur | Révision : 2026-10-25\n\nUne modification du logiciel est relue par une deuxième personne avant sa mise en production. Les tests automatiques du dépôt doivent réussir, et la personne qui pilote la livraison vérifie les notes de changement.\n\nLes mises en production ordinaires ont lieu le mardi ou le jeudi avant 15 h 00, heure suisse. Une correction urgente peut suivre un autre horaire avec accord du responsable technique. Un retour arrière est préparé avant chaque mise en production.\n",
+      "text_bytes": 559,
+      "payload_bytes": 38840,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:6f4fef42c76ce780aa082c20b34f88e6",
+      "name": "18_export.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Export des relevés\nStatut : En vigueur | Révision : 2026-11-01\n\nUn administrateur client peut télécharger les relevés au format CSV depuis les paramètres du compte. L'export contient le site, la date, la valeur et l'unité. Il ne contient pas les mots de passe ni les jetons de connexion.\n\nLe client est responsable de protéger les fichiers exportés et de les conserver selon ses propres règles. Pour les données qui ne figurent pas dans l'export standard, contacter support@clairrive.example.\n",
+      "text_bytes": 515,
+      "payload_bytes": 38716,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:6eb7a024f9b8cef1c3ad3cbce6adfbe3",
+      "name": "16_integration_client.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Mise en route d'un nouveau client\nStatut : En vigueur | Révision : 2026-10-15\n\nLa mise en route commence après signature de l'offre et désignation d'un administrateur côté client. Les opérations clients planifient une séance de lancement, recueillent la liste des sites et expliquent le format d'import des relevés.\n\nAvant ouverture du compte, le client vérifie l'exactitude des noms de site. À la fin de la mise en route, un membre des opérations vérifie avec l'administrateur qu'un premier relevé est visible. Noé Besson suit le dossier jusqu'à cette vérification.\n",
+      "text_bytes": 594,
+      "payload_bytes": 38944,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:2f47d680fb6c474d0f1de099eaae1354",
+      "name": "14_priorites_incident.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Priorités des incidents de service\nStatut : En vigueur | Révision : 2026-11-01\n\nUn incident P1 correspond à une indisponibilité complète de Rive pour tous les clients ou à une exposition confirmée de données. La personne d'astreinte technique prévient immédiatement la direction et l'équipe sécurité si des données sont en cause.\n\nUn incident P2 touche une fonction importante ou plusieurs clients, mais le service reste partiellement utilisable. Un défaut mineur sans impact sur le travail principal est classé P3. Les niveaux de priorité décrivent l'impact ; ils ne promettent pas de délai de résolution.\n",
+      "text_bytes": 638,
+      "payload_bytes": 39060,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:c6b7fa699748d061486aec6ee1978f44",
+      "name": "13_support.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Traitement des demandes d'assistance\nStatut : En vigueur | Révision : 2026-11-01\n\nLes demandes clients arrivent à support@clairrive.example. Elles sont prises en charge du lundi au vendredi, de 09 h 00 à 17 h 00, heure suisse, hors jours fériés à Fribourg. Noé Besson attribue chaque demande à la personne compétente.\n\nL'objectif interne est d'accuser réception dans un délai de huit heures ouvrées. Cet objectif n'est pas une garantie contractuelle de résolution. En dehors des heures de service, le compteur reprend au prochain créneau ouvré.\n",
+      "text_bytes": 571,
+      "payload_bytes": 38868,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:ba6073549d9914815be822f30de53b1f",
+      "name": "12_offres.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Offres Rive\nStatut : En vigueur | Révision : 2026-10-01\n\nRive Essentiel inclut un site et jusqu'à cinq comptes utilisateurs. Rive Équipe inclut jusqu'à cinq sites et vingt comptes utilisateurs. Les deux offres comprennent l'export CSV et l'assistance par courrier électronique.\n\nLe tarif et la durée du contrat sont indiqués dans l'offre signée par chaque client. La présente fiche décrit les capacités des offres ; elle ne fixe pas un prix universel et ne remplace pas les conditions contractuelles.\n",
+      "text_bytes": 523,
+      "payload_bytes": 38740,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:f65a74baf849fa4740ab39972056a6ff",
+      "name": "11_donnees_clients.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Données clients et export\nStatut : En vigueur | Révision : 2026-11-01\n\nRive stocke les relevés transmis par le client, le nom des sites et les comptes des utilisateurs autorisés. Clairrive n'a pas besoin de numéros de carte bancaire pour afficher les tableaux de bord. Les clients ne doivent pas ajouter de données de santé dans les champs de commentaire.\n\nUn client administrateur peut demander un export CSV depuis les paramètres du compte. Les relevés du site y figurent avec leur date et leur unité. Pour une demande de suppression, l'équipe opérations vérifie l'identité du demandeur et transmet le dossier à la direction.\n",
+      "text_bytes": 654,
+      "payload_bytes": 39100,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:5ccdff3f5991976fd14794ed28d9160d",
+      "name": "10_sauvegardes.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Sauvegardes de Rive\nStatut : En vigueur | Révision : 2026-10-20\n\nLes données de production de Rive sont sauvegardées chaque nuit à 02 h 00, heure suisse. Les sauvegardes quotidiennes sont conservées pendant 30 jours. Une copie mensuelle est conservée pendant 12 mois. Ces durées concernent les sauvegardes, pas la durée de conservation des données client dans l'application.\n\nL'équipe technique teste une restauration au moins une fois par trimestre et consigne la date et le résultat dans le registre interne. Une copie répliquée du service n'est pas considérée comme une sauvegarde indépendante.\n",
+      "text_bytes": 625,
+      "payload_bytes": 39016,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:4ec818215b0f8d984c03c863a9c81da7",
+      "name": "09_incident_securite.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Signaler un incident de sécurité\nStatut : En vigueur | Révision : 2026-11-10\n\nUne perte d'ordinateur, un message suspect ou la divulgation d'un secret doit être signalé sans attendre à securite@clairrive.example. Décrire les faits observés, l'heure approximative et les systèmes concernés. Ne pas transmettre de mot de passe dans le signalement.\n\nSi une session paraît compromise, déconnecter l'appareil du réseau lorsque cela peut être fait sans détruire d'éléments utiles, puis attendre les instructions de l'équipe sécurité. Ne pas annoncer une cause ou une résolution au client avant validation.\n",
+      "text_bytes": 632,
+      "payload_bytes": 39044,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:9978ea32e84a781a1da33b81ecb887dd",
+      "name": "08_mots_de_passe.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Mots de passe et secrets\nStatut : En vigueur | Révision : 2026-09-01\n\nLes mots de passe de Clairrive sont créés et conservés dans le gestionnaire de secrets approuvé par l'équipe sécurité. Il est interdit de copier un mot de passe ou un jeton d'accès dans un ticket client, un document partagé ou un dépôt de code.\n\nSi un secret apparaît accidentellement dans un document ou un message, prévenir immédiatement securite@clairrive.example. L'équipe sécurité évalue sa révocation et sa rotation ; supprimer le message seul ne suffit pas à traiter l'incident.\n",
+      "text_bytes": 588,
+      "payload_bytes": 38920,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:e4d5c083b81fdedad9f14d9543841a84",
+      "name": "07_acces.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Accès aux services internes\nStatut : En vigueur | Révision : 2026-11-01\n\nTout accès à un service interne requiert un compte individuel. L'authentification multifacteur est obligatoire pour la messagerie et le dépôt de code. Les comptes partagés ne doivent pas être utilisés pour ces deux services.\n\nUne demande d'accès indique le service, la raison professionnelle et la date de fin prévue si l'accès est temporaire. Inès Favre ou l'équipe sécurité confirme l'accès après validation du responsable concerné. Un départ doit être signalé avant la date de fin afin de retirer les accès.\n",
+      "text_bytes": 618,
+      "payload_bytes": 38992,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:c494194d8a8aaec6d81525db0208894f",
+      "name": "06_achats.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Achats et matériel\nStatut : En vigueur | Révision : 2026-11-01\n\nUn achat de matériel jusqu'à 200 CHF doit être validé par le responsable d'équipe avant commande. Au-delà de 200 CHF, l'accord préalable de Maya Rochat est nécessaire. Le prix considéré est le montant total de la commande, hors frais de livraison.\n\nL'ordinateur professionnel reste la propriété de Clairrive. Toute perte doit être déclarée immédiatement à l'équipe sécurité, même si une recherche est en cours.\n",
+      "text_bytes": 509,
+      "payload_bytes": 38700,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:4c0d819c30d83d89b849f5950d363137",
+      "name": "05_frais.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Frais professionnels et remboursement\nStatut : En vigueur | Révision : 2026-09-15\n\nPour les déplacements professionnels autorisés en Suisse, Clairrive rembourse le billet de transport public en deuxième classe sur présentation du justificatif. Un repas pris lors d'un déplacement d'une journée peut être remboursé jusqu'à 25 CHF, justificatif compris.\n\nLa note de frais est transmise à operations@clairrive.example au plus tard le cinquième jour ouvré du mois suivant. Les achats de matériel informatique suivent la procédure d'achat, pas cette procédure de repas.\n",
+      "text_bytes": 592,
+      "payload_bytes": 38920,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:4003c8d73a79367dc596b095731c2be9",
+      "name": "04_conges.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Demander un congé\nStatut : En vigueur | Révision : 2026-10-01\n\nPour une absence planifiée d'au moins trois jours ouvrés, envoyer une demande au responsable au moins trois semaines à l'avance. Une absence planifiée d'un ou deux jours est demandée au moins cinq jours ouvrés à l'avance. La demande indique les dates et la personne qui reprend les dossiers urgents.\n\nLe congé est considéré comme approuvé uniquement après confirmation du responsable. Une maladie ou une urgence imprévisible ne suit pas ce délai : prévenir son responsable dès que possible.\n",
+      "text_bytes": 583,
+      "payload_bytes": 38900,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:b0d5d1308e83c3c87462261217fc4ebb",
+      "name": "03_teletravail.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Organisation du télétravail\nStatut : En vigueur | Révision : 2026-10-01\n\nLes membres de l'équipe peuvent travailler à distance jusqu'à deux jours par semaine, en accord avec leur responsable. Le mardi est le jour commun au bureau de Fribourg. Les deux jours de travail à distance ne se reportent pas sur la semaine suivante.\n\nUne présence sur site peut être demandée pour une visite client ou un atelier préparé à l'avance. Les situations individuelles particulières sont discutées avec la direction ; cette règle ne garantit pas une autorisation automatique.\n",
+      "text_bytes": 587,
+      "payload_bytes": 38916,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:aae0f394962ddfca97d3c7cd6ca9c91d",
+      "name": "02_organisation.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Rôles et personnes de référence\nStatut : En vigueur | Révision : 2026-11-01\n\nMaya Rochat dirige Clairrive et approuve les dépenses exceptionnelles. Noé Besson coordonne les opérations clients ; il attribue les demandes et suit les mises en route. Inès Favre est responsable de la sécurité et des accès. Léo Marchand coordonne le développement du produit Rive.\n\nUne personne de référence peut être absente. En son absence, les demandes de sécurité vont à l'adresse collective securite@clairrive.example. Pour le suivi client, utiliser operations@clairrive.example plutôt qu'une adresse personnelle.\n",
+      "text_bytes": 629,
+      "payload_bytes": 39028,
+      "chunk_count": 3,
+      "compression": "none"
+    },
+    {
+      "id": "version:ad701b6db7dbdae26c1b1068f406ca57",
+      "name": "01_entreprise.txt",
+      "node": "knowledge@node-c",
+      "text": "Document : Présentation de Clairrive SA\nStatut : En vigueur | Révision : 2026-11-01\n\nClairrive SA est une entreprise fictive de neuf personnes basée à Fribourg. Elle aide de petites structures à suivre leur consommation d'eau grâce à un tableau de bord nommé Rive. Clairrive vend l'accès au logiciel et accompagne les clients pendant leur mise en route. Elle ne vend pas de compteurs et n'installe pas de matériel.\n\nL'équipe comprend la direction, les opérations clients, le développement et la sécurité. La langue interne de référence est le français ; certains supports clients sont traduits en allemand. Les noms et adresses du corpus sont fictifs.\n",
+      "text_bytes": 670,
+      "payload_bytes": 39136,
+      "chunk_count": 3,
+      "compression": "none"
+    }
+  ]
+}

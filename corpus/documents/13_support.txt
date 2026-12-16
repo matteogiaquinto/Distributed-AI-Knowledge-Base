@@ -1,0 +1,6 @@
+Document : Traitement des demandes d'assistance
+Statut : En vigueur | Révision : 2026-11-01
+
+Les demandes clients arrivent à support@clairrive.example. Elles sont prises en charge du lundi au vendredi, de 09 h 00 à 17 h 00, heure suisse, hors jours fériés à Fribourg. Noé Besson attribue chaque demande à la personne compétente.
+
+L'objectif interne est d'accuser réception dans un délai de huit heures ouvrées. Cet objectif n'est pas une garantie contractuelle de résolution. En dehors des heures de service, le compteur reprend au prochain créneau ouvré.

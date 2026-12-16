@@ -1,0 +1,6 @@
+Document : Communication pendant un incident P1
+Statut : En vigueur | Révision : 2026-11-01
+
+Pour un incident P1, l'équipe opérations prépare un premier message aux clients concernés après confirmation de l'impact par la personne technique en charge. Le message décrit les fonctionnalités touchées et indique l'heure de la prochaine mise à jour prévue.
+
+Le point de situation est révisé au moins toutes les 60 minutes pendant les heures de support, même si la cause n'est pas encore connue. L'équipe ne promet pas de retour à la normale avant estimation validée par la personne technique responsable.

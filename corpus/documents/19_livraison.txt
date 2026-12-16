@@ -1,0 +1,6 @@
+Document : Mise en production du logiciel
+Statut : En vigueur | Révision : 2026-10-25
+
+Une modification du logiciel est relue par une deuxième personne avant sa mise en production. Les tests automatiques du dépôt doivent réussir, et la personne qui pilote la livraison vérifie les notes de changement.
+
+Les mises en production ordinaires ont lieu le mardi ou le jeudi avant 15 h 00, heure suisse. Une correction urgente peut suivre un autre horaire avec accord du responsable technique. Un retour arrière est préparé avant chaque mise en production.

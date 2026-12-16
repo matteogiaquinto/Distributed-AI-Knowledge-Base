@@ -1,0 +1,6 @@
+Document : Mots de passe et secrets
+Statut : En vigueur | Révision : 2026-09-01
+
+Les mots de passe de Clairrive sont créés et conservés dans le gestionnaire de secrets approuvé par l'équipe sécurité. Il est interdit de copier un mot de passe ou un jeton d'accès dans un ticket client, un document partagé ou un dépôt de code.
+
+Si un secret apparaît accidentellement dans un document ou un message, prévenir immédiatement securite@clairrive.example. L'équipe sécurité évalue sa révocation et sa rotation ; supprimer le message seul ne suffit pas à traiter l'incident.

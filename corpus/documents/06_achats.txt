@@ -1,0 +1,6 @@
+Document : Achats et matériel
+Statut : En vigueur | Révision : 2026-11-01
+
+Un achat de matériel jusqu'à 200 CHF doit être validé par le responsable d'équipe avant commande. Au-delà de 200 CHF, l'accord préalable de Maya Rochat est nécessaire. Le prix considéré est le montant total de la commande, hors frais de livraison.
+
+L'ordinateur professionnel reste la propriété de Clairrive. Toute perte doit être déclarée immédiatement à l'équipe sécurité, même si une recherche est en cours.

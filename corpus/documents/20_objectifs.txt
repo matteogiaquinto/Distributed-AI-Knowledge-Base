@@ -1,0 +1,6 @@
+Document : Indicateurs internes
+Statut : En vigueur | Révision : 2026-11-01
+
+Clairrive suit chaque mois le nombre de nouveaux comptes clients, les demandes de support reçues et le nombre de demandes auxquelles un accusé de réception a été envoyé dans les huit heures ouvrées. Ces indicateurs servent à organiser le travail ; ils ne constituent pas des engagements contractuels.
+
+La disponibilité du service est calculée à partir des mesures de supervision sur le mois civil. Les périodes de maintenance ne sont pas automatiquement exclues du calcul interne.

@@ -1,0 +1,56 @@
+services:
+  node-a:
+    build: .
+    hostname: node-a
+    working_dir: /app
+    environment:
+      KNOWLEDGE_DATA_DIR: /data
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL:-qwen3.5:2b}
+      OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-qwen3-embedding:0.6b}
+      WEB_PORT: "4000"
+    volumes:
+      - node-a-data:/data
+      - ./frontend/dist:/app/frontend/dist:ro
+    ports:
+      - "127.0.0.1:4001:4000"
+    command: elixir --sname knowledge@node-a --cookie projet_secret -S mix run --no-halt
+
+  node-b:
+    build: .
+    hostname: node-b
+    working_dir: /app
+    environment:
+      KNOWLEDGE_DATA_DIR: /data
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL:-qwen3.5:2b}
+      OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-qwen3-embedding:0.6b}
+      WEB_PORT: "4000"
+    volumes:
+      - node-b-data:/data
+      - ./frontend/dist:/app/frontend/dist:ro
+    ports:
+      - "127.0.0.1:4002:4000"
+    command: elixir --sname knowledge@node-b --cookie projet_secret -S mix run --no-halt
+
+  node-c:
+    build: .
+    hostname: node-c
+    working_dir: /app
+    environment:
+      KNOWLEDGE_DATA_DIR: /data
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL:-qwen3.5:2b}
+      OLLAMA_EMBED_MODEL: ${OLLAMA_EMBED_MODEL:-qwen3-embedding:0.6b}
+      WEB_PORT: "4000"
+    volumes:
+      - node-c-data:/data
+      - ./frontend/dist:/app/frontend/dist:ro
+    ports:
+      - "127.0.0.1:4003:4000"
+    command: elixir --sname knowledge@node-c --cookie projet_secret -S mix run --no-halt
+
+volumes:
+  node-a-data:
+  node-b-data:
+  node-c-data:

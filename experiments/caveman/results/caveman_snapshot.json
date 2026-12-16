@@ -1,0 +1,484 @@
+{
+  "records": [
+    {
+      "id": "version:36940204de45c07746038da90bfa6973",
+      "name": "22_reunion_riviere.txt",
+      "node": "knowledge@node-a",
+      "text": "PROJET RIVIÈRE - PRÉPARATION RÉUNION\nSTATUT : EN VIGUEUR | RÉVISION : 2026-11-20\n\nPour la séance du 8 déc avec Atelier du Parc, Noé Besson doit confirmer noms sites et personne admin client. Inès Favre présentera activation auth multifacteur comptes concernés.\n\nQuestions ouvertes : identité admin client et date réelle réception premier fichier. Au 20 nov 2026 aucune réception confirmée dans cette note.",
+      "text_bytes": 420,
+      "payload_bytes": 38480,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:d4212777b69495961f4399c2ca0c016d",
+      "name": "19_livraison.txt",
+      "node": "knowledge@node-a",
+      "text": "MISE EN PRODUCTION LOGICIEL\nSTATUT : EN VIGUEUR | REVISION : 2026-10-25\n\nModification relue par deuxième personne avant mise en production. Tests automatiques du dépôt réussis. Pilote livraison vérifie notes changement.\n\nMise en production ordinaire mardi ou jeudi avant 15 h 00 heure suisse. Correction urgente possible autre horaire accord responsable technique. Retour arrière préparé avant chaque mise en production.",
+      "text_bytes": 428,
+      "payload_bytes": 38496,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:97730263cd77ab444ca282d4eb599181",
+      "name": "24_glossaire.txt",
+      "node": "knowledge@node-a",
+      "text": "Glossaire Clairrive\nStatut : En vigueur | Révision : 2026-11-01\nDans ce corpus, Rive est le logiciel fictif de suivi de consommation d'eau. Un site est un lieu suivi par un client dans Rive. Un relevé est une valeur de consommation associée à un site, à une date et à une unité. Le travail à domicile et le télétravail désignent la même pratique dans les questions internes. Une mise en route client correspond à la phase d'intégration après la signature de l'offre. P1, P2 et P3 sont des catégories d'incident, pas des noms d'offres.",
+      "text_bytes": 550,
+      "payload_bytes": 14168,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:9e7b237241423a04b05db7ba2012aa96",
+      "name": "23_regles_recherche.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT : EN VIGUEUR | RÉVISION : 2026-11-20\nLorsqu'une question porte sur une règle interne, consulter la version en vigueur à la date demandée et mentionner le titre de la source. Une règle historique ne doit pas être présentée comme la règle actuelle sans préciser sa période de validité. Si aucune source ne permet de répondre, indiquer que l'information est absente. Ne pas déduire un tarif, un délai de résolution ou une approbation à partir d'un objectif interne.",
+      "text_bytes": 486,
+      "payload_bytes": 14008,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:d2f6a63d3c9ae211f5bd1b05b0497845",
+      "name": "18_export.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nADMINISTRATEUR CLIENT : TACHETCHELLE\nTéléchargement relevés CSV depuis paramètres compte.\nContient site, date, valeur, unité.\nPas mots de passe ni jetons connexion.\nResponsabilité client : protéger fichiers et les conserver selon ses propres règles.\nDonnées non exportées standard : contacter support@clairrive.example.",
+      "text_bytes": 373,
+      "payload_bytes": 13692,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:eefe92c83069b3daf3c86af05aa02548",
+      "name": "17_import_donnees.txt",
+      "node": "knowledge@node-a",
+      "text": "Fichier import CSV UTF-8 ligne en-tête. Colonnes site date valeur unite. Date AAAA-MM-JJ. Unité m3. Ligne = relevé site date. Contrôle doublons valeurs manquantes avant import. Rive rejette date format erroné. Opérations demande fichier corrigé.",
+      "text_bytes": 252,
+      "payload_bytes": 13380,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:2fda3c2f8f12ada66ebefdea03630aa8",
+      "name": "13_support.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nDemandes clients : support@clairrive.example\nHoraires : Lundi-Vendredi, 09h-17h (heure suisse), hors jours fériés à Fribourg.\nAttribution : Noé Besson vers la personne compétente.\nObjectif interne : accus réception sous huit heures ouvrées.\nNote : Cet objectif n'est pas une garantie contractuelle de résolution.\nExclusion : Hors heures de service, le compteur reprend au prochain créneau ouvré.",
+      "text_bytes": 449,
+      "payload_bytes": 13896,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:1bc3c2fee579c2ee9eefd72021eb9583",
+      "name": "11_donnees_clients.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nRIVE STOCKE LES RELEVES TRANSMIS PAR LE CLIENT, LE NOM DES SITES ET LES COMPTES DES UTILISATEURS AUTORISES. CLAIRRIVE N'AVOIE PAS DE NUMEROS DE CARTE BANCAIRE POUR AFFICHER LES TABLEAUX DE BORD. LES CLIENTS NE DOIVENT PAS AJOUTER DE DONNEES DE SANTE DANS LES CHAMPS DE COMMENTAIRES.\nUN CLIENT ADMINISTRATEUR PEUT DEMANDER UN EXPORT CSV DESSUS LES PARAMETRES DU COMPTO. LES RELEVES DU SITE Y FIGURENT AVEC LEURS DATE ET LEUR UNITE. POUR UNE DEMANDE DE SUPPRESSION, L'EQUIPE OPERATIONS VERIFIE L'IDENTITE DU DEMANDEUR ET TRANSMET LE DOSSIER A LA DIRECTION.",
+      "text_bytes": 598,
+      "payload_bytes": 14304,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:77b273210750a8f2c2857724550abae8",
+      "name": "07_acces.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nTOUT ACCES SERVICE INTERNE REQUIET COMPTE INDIVIDUEL.\nAUTHENTIFICATION MULTIFACTEUR OBLIGATOIRE MESSENGER ET DEPOT CODE.\nCOMPTES PARTAGES NON UTILISES POUR CES DEUX SERVICES.\n\nDEMANDE D'ACCES : SERVICE, RAISON PROFESSIONNELLE, DATE FIN TEMPORAIRE.\nINES FAVRE OU EQUIPE SECTEURE CONFIRME ACCES APRES VALIDATION RESPONSABLE.\nPARTIE A LA DATE FIN RETIRER ACCES.",
+      "text_bytes": 402,
+      "payload_bytes": 26096,
+      "chunk_count": 2,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:f8c33d65956b4cc0dda32487e9a3b750",
+      "name": "06_achats.txt",
+      "node": "knowledge@node-a",
+      "text": "ACHATS ET MATERIEL\nSTATUT : EN VIGUEUR | REVISION : 2026-11-01\n\nACHAT MATIEREL <200 CHF> VALIDATION EQUIPE RESPONSABLE AVANT COMMANDE. >ACHAT >200 CHF> ACCORD PRALABLE MAYA ROCHAT. >PRIX CONSIDERE = TOTAL COMMANDE HORS LIVRAISONS.\n\nORDINATEUR PROFESSIONNEL PROPRIETE CLAIRRIVE. >PERTE IMMEDIATEMENT DECLARER EQUIPE SECURITE MENEE RECHERCHE EN COURS.",
+      "text_bytes": 349,
+      "payload_bytes": 38280,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:f4e917d06106ee38d1c146a1fa6c8683",
+      "name": "05_frais.txt",
+      "node": "knowledge@node-a",
+      "text": "FRAIS PROFESSIONNELS REMBOURSEMENT\nSTATUT : EN VIGUEUR | REVISION : 2026-09-15\n\nDEPLACEMENTS SWITZERLAND\nClairrive rembourse billet transport public classe 2e justificatif. Repas jour 1 jour max 25 CHF justificatif.\n\nNOTE FRAIS OPERATIONS@clairrive.example au plus tard 5eme jour ouvré mois suivant. Achats matériel informatique suivent procédure achat pas cette procédure repas.",
+      "text_bytes": 383,
+      "payload_bytes": 38368,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:fc345bcc6f2dc15897cee223886df295",
+      "name": "08_mots_de_passe.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-09-01\nMOTS DE PASSE CLAIRRIVE CREES ET CONSERVES DANS GESTIONNAIRE SECRETS APPROUVE PAR EQUIPE SECURITE. INTERDIT COPIER MOT DE PASSE OU JETON ACCES DANS TICKET CLIENT, DOCUMENT PARTAGE ou DEPOT CODE.\nSI SECRET APARUENT ACCIDENTELLEMENT DANS DOCUMENT OU MESSAGE, PREVENIR IMMEDIATEMENT securite@clairrive.example. EQUIPE SECURITE EVALUE REVOCAISON ET ROTATION ; SUPPRIMER MESSAGE SEUL NE SUFFIT PAS A TRAITER INCIDENT.",
+      "text_bytes": 456,
+      "payload_bytes": 13924,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:2894c2c6dc2a152d193d7e08bb83620b",
+      "name": "04_conges.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT: EN VIGUEUR | REVISION: 2026-10-01\nABSENCE PLANIFIEE DE PLUS DE TROIS JOURS OUVRES: DEMANDE AU RESPONSABLE MINIMUM TROIS SEMAINES AVANCE.\nABSENCE DE UN OU DEUX JOURS OUVRES: DEMANDE AU RESPONSABLE MINIMUM CINQ JOURS AVANCE.\nLA DEMANDE INDIQUE LES DATES ET LA PERSONE QUI REPREND LES DOSSIERS URGENTS.\nLE CONGE EST CONSIDERE COMME APPROUVE UNIQUEMENT APRES CONFIRMATION DU RESPONSABLE.\nMALADIE OU URGENCE IMPREVISIBLE: NE SUIT PAS CE DELAI. PREVENIR LE RESPONSABLE D'ESSENTIELLEMENT POSSIBLE.",
+      "text_bytes": 498,
+      "payload_bytes": 14028,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:c36f453fcc0ee6386dc0c3c47b88a57a",
+      "name": "02_organisation.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nMAYA ROCHEAT DIRIGE CLAIRRIVE ET APPROUVE LES DEPENSES EXCEPTIONNELLES. NOE BESSON COORDONE OPERATIONS CLIENTES ; IL ATTRIBUE DEMANDES ET SUIT MISES EN ROUTE. INES FAVRE EST RESPONSABLE DE SECURITE ET D'ACCES. LEO MARCHAND COORDONE DEVELOPPEMENT DU PRODUIT RIVE.\nUNE PERSONNE DE REFERENCE PEUT ETRE ABSENTE. EN SON ABSENCE, LES DEMANDES DE SECURITE VAENT A L'ADRESSE COLLECTIVE SECURITE@CLAIRRIVE.EXAMPLE. POUR LE SUIVI CLIENT, UTILISER OPERATIONS@CLAIRRIVE.EXAMPLE OULTR QUE UNE ADRESSE PERSONNELLE.",
+      "text_bytes": 544,
+      "payload_bytes": 14156,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:8d77faff8638e863017262e2daa80494",
+      "name": "01_entreprise.txt",
+      "node": "knowledge@node-a",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nCLAIRRIVE SA : Entreprise fictive de neuf personnes basée à Fribourg. Aide petites structures suivre consommation d'eau via tableau de bord nommé Rive. Vend accès logiciel, accompagne mise en route. Ne vend pas compteurs, ne met pas en place matériel.\nEquipe : Direction, Operations clients, Developpement, Sécurité. Langue interne : français. Certains supports clients traduits en allemand. Noms et adresses du corpus fictifs.",
+      "text_bytes": 479,
+      "payload_bytes": 13980,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:36940204de45c07746038da90bfa6973",
+      "name": "22_reunion_riviere.txt",
+      "node": "knowledge@node-b",
+      "text": "PROJET RIVIÈRE - PRÉPARATION RÉUNION\nSTATUT : EN VIGUEUR | RÉVISION : 2026-11-20\n\nPour la séance du 8 déc avec Atelier du Parc, Noé Besson doit confirmer noms sites et personne admin client. Inès Favre présentera activation auth multifacteur comptes concernés.\n\nQuestions ouvertes : identité admin client et date réelle réception premier fichier. Au 20 nov 2026 aucune réception confirmée dans cette note.",
+      "text_bytes": 420,
+      "payload_bytes": 38480,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:1220d596a41807bd19ae359fa93d8309",
+      "name": "20_objectifs.txt",
+      "node": "knowledge@node-b",
+      "text": "INDICATEURS INTERNE\nSTATUT : EN VIGUEUR | RÉVISION : 2026-11-01\n\nCLARRIVE suit chaque mois le nombre de nouveaux comptes clients, les demandes de support reçues et le nombre de demandes auxquelles un accusé de réception a été envoyé dans les huit heures ouvrées. Ces indicateurs servent à organiser le travail ; ils ne constituent pas des engagements contractuels.\n\nLa disponibilité du service est calculée à partir des mesures de supervision sur le mois civil. Les périodes de maintenance ne sont pas automatiquement exclues du calcul interne.",
+      "text_bytes": 557,
+      "payload_bytes": 38840,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:97730263cd77ab444ca282d4eb599181",
+      "name": "24_glossaire.txt",
+      "node": "knowledge@node-b",
+      "text": "Glossaire Clairrive\nStatut : En vigueur | Révision : 2026-11-01\nDans ce corpus, Rive est le logiciel fictif de suivi de consommation d'eau. Un site est un lieu suivi par un client dans Rive. Un relevé est une valeur de consommation associée à un site, à une date et à une unité. Le travail à domicile et le télétravail désignent la même pratique dans les questions internes. Une mise en route client correspond à la phase d'intégration après la signature de l'offre. P1, P2 et P3 sont des catégories d'incident, pas des noms d'offres.",
+      "text_bytes": 550,
+      "payload_bytes": 14168,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:9e7b237241423a04b05db7ba2012aa96",
+      "name": "23_regles_recherche.txt",
+      "node": "knowledge@node-b",
+      "text": "STATUT : EN VIGUEUR | RÉVISION : 2026-11-20\nLorsqu'une question porte sur une règle interne, consulter la version en vigueur à la date demandée et mentionner le titre de la source. Une règle historique ne doit pas être présentée comme la règle actuelle sans préciser sa période de validité. Si aucune source ne permet de répondre, indiquer que l'information est absente. Ne pas déduire un tarif, un délai de résolution ou une approbation à partir d'un objectif interne.",
+      "text_bytes": 486,
+      "payload_bytes": 14008,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:fe53f2a675c7e1494f64e93da5e2f81a",
+      "name": "21_projet_riviere.txt",
+      "node": "knowledge@node-b",
+      "text": "PROJET RIVIERE - NOTE DE LANCEMENT\nSTATUT : EN VIGUEUR | REVISION : 2026-11-12\nLE PROJET RIVIERE CONCERNE LA MIS EN ROUTE D'UN CLIENT FICTIF NOMME ATELIER DU PARC. L'OFFRE CHOISIE EST RIVE EQUIPE. LE CLIENT PREVIENT TROIS SITES : NORD, CENTRE ET SUD. LA SEANCE DE LANCEMENT EST FIXEE AU 8 DECEMBRE 2026.\nNOE BESSON COORDONE LA MIS EN ROUTE COTE CLAIRRIVE. LA PREMIERE LIVRAISON DE DONNEES EST ATTENDUE AU FORMAT CSV LE 4 DECEMBRE 2026. LES DATES SONT DES JALONS PREVUS, PAS LA CONFIRMATION QUE LES ACTIONS ONT ETES REALISEES.",
+      "text_bytes": 525,
+      "payload_bytes": 14108,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:057d6bac59414968c88474d1b42bf906",
+      "name": "16_integration_client.txt",
+      "node": "knowledge@node-b",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-10-15\nMISE EN ROUTE : Commence après signature de l'offre et désignation d'un administrateur client.\nOPERATIONS CLIENTS : Planifient une séance de lancement, recueillent la liste des sites, expliquent le format d'import des relevés.\nAVANT OUVERTURE DU COMPTOIR : Le client vérifie l'exactitude des noms de site.\nFIN DE LA MISE EN ROUTE : Un membre des opérations vérifie avec l'administrateur qu'un premier relevé est visible.\nNOÉ BESSON : Suit le dossier jusqu'à cette vérification.",
+      "text_bytes": 532,
+      "payload_bytes": 14132,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:62d1066f3236e010b83f24466504433b",
+      "name": "15_communication_incident.txt",
+      "node": "knowledge@node-b",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nINCIDENT P1 : MESSAGE CLIENT\nPREMIER MESSAGE A LA PERSONNE TECH CONFIRMANT L'IMPACT.\nMESSAGE : FONCTIONNALITES TOUCHES + HEURE PROCHAINE MISE A JOUR.\n\nPOINT DE SITUATION REVISIONNAGE AU MINIMUM TOUTES LES 60 MINUTES PENDANT LES HEURES DE SUPPORT, MOI SI LA CAUSE N'EST PAS CONNAITE.\nL'EQUIPE NE PROMET PAS DE RETOUR A LA NORME AVANT ESTIMATION VALIDEE PAR LA PERSONNE TECH RESPONSABLE.",
+      "text_bytes": 429,
+      "payload_bytes": 26188,
+      "chunk_count": 2,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:364069c296168d128ebe527bb6715116",
+      "name": "14_priorites_incident.txt",
+      "node": "knowledge@node-b",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nINCIDENT P1 : Indisponibilité complète Rive tous clients ou exposition confirmée données. Personne d'astreinte technique prévient immédiatement direction et équipe sécurité si données en cause.\nINCIDENT P2 : Fonction importante ou plusieurs clients, service partiellement utilisable. Defaut mineur sans impact travail principal classé P3. Niveaux priorites décrivent impact ; ne promettent pas délai résolution.",
+      "text_bytes": 469,
+      "payload_bytes": 13964,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:2fda3c2f8f12ada66ebefdea03630aa8",
+      "name": "13_support.txt",
+      "node": "knowledge@node-b",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nDemandes clients : support@clairrive.example\nHoraires : Lundi-Vendredi, 09h-17h (heure suisse), hors jours fériés à Fribourg.\nAttribution : Noé Besson vers la personne compétente.\nObjectif interne : accus réception sous huit heures ouvrées.\nNote : Cet objectif n'est pas une garantie contractuelle de résolution.\nExclusion : Hors heures de service, le compteur reprend au prochain créneau ouvré.",
+      "text_bytes": 449,
+      "payload_bytes": 13896,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:1a97f9a235d3ba3e90240c4619d43668",
+      "name": "10_sauvegardes.txt",
+      "node": "knowledge@node-b",
+      "text": "SAUVEGARDES RIVE\nSTATUT : EN VIGUEUR | REVISION : 2026-10-20\n\nPRODUCTION SAUVEGARDEES CHAQUE NUIT A 02 H 00 HEURE SUISSE. SAUVEGARDES QUOTIDIENNES CONSERVES PENDANT 30 JOURS. COPIE MENSALE CONSERVEE PENDANT 12 MOIS. CEAUX DURERES CONCERNENT LES SAUVEGARDES PAS LA DURÉE DE CONSERVATION DES DONNEES CLIENT DANS L'APPLICATION.\n\nTECHNIQUE TEST RESTAURATION AU MINIMUM UNE FOIS PAR TRIMESTRE CONSIGNE LA DATE ET LE RESULTAT DANS LE REGISTRE INTERNE. COPIE REPLICEE DU SERVICE N'EST PAS CONSIDEREE COMME UNE SAUVEGARDE INDEPENDANTE.",
+      "text_bytes": 528,
+      "payload_bytes": 38764,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:2f9cc249cf8dd2b6be8a10027f5f5657",
+      "name": "09_incident_securite.txt",
+      "node": "knowledge@node-b",
+      "text": "SECURITE@CLAIRRIVE.EXAMPLE\nSTATUT : EN VIGUEUR | REVISION : 2026-11-10\n\nPERTE ORDINATEUR MESSAGE SUSPECT DIVAGUATION SECRET SIGNALER IMMEDIATEMENT sans attendre.\nDESCRIRE FAITS HEURE SYSTEMES CONCERNES. NE PAS TRANSMETTRE MOT DE PASSE.\n\nSESSION COMPROMISE DETRONNER APPAREIL DU RESEAU SI POSSIBLE SANS DISTRUIRE ELEMENTS UTILES.\nATTENIR INSTRUCTIONS EQUIPE SECURITE. NE PAS ANNONCER CAUSE RESOLUTION CLIENT AVANT VALIDATION.",
+      "text_bytes": 424,
+      "payload_bytes": 38496,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:992cb0228d4574927749d9e55d66edf3",
+      "name": "12_offres.txt",
+      "node": "knowledge@node-b",
+      "text": "OFFRES RIVE STATUT EN VIGUEUR REVISION 2026-10-01\nRive Essentiel: site + jusqu'à 5 comptes utilisateurs.\nRive Equipe: jusqu'à 5 sites + 20 comptes utilisateurs.\nToutes deux incluent export CSV et assistance email.\nTarif et durée du contrat dans l'offre signée par le client.\nFiche décrit les capacités des offres.\nNe fixe pas un prix universel.\nNe remplace pas les conditions contractuelles.",
+      "text_bytes": 397,
+      "payload_bytes": 13756,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:fc345bcc6f2dc15897cee223886df295",
+      "name": "08_mots_de_passe.txt",
+      "node": "knowledge@node-b",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-09-01\nMOTS DE PASSE CLAIRRIVE CREES ET CONSERVES DANS GESTIONNAIRE SECRETS APPROUVE PAR EQUIPE SECURITE. INTERDIT COPIER MOT DE PASSE OU JETON ACCES DANS TICKET CLIENT, DOCUMENT PARTAGE ou DEPOT CODE.\nSI SECRET APARUENT ACCIDENTELLEMENT DANS DOCUMENT OU MESSAGE, PREVENIR IMMEDIATEMENT securite@clairrive.example. EQUIPE SECURITE EVALUE REVOCAISON ET ROTATION ; SUPPRIMER MESSAGE SEUL NE SUFFIT PAS A TRAITER INCIDENT.",
+      "text_bytes": 456,
+      "payload_bytes": 13924,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:2894c2c6dc2a152d193d7e08bb83620b",
+      "name": "04_conges.txt",
+      "node": "knowledge@node-b",
+      "text": "STATUT: EN VIGUEUR | REVISION: 2026-10-01\nABSENCE PLANIFIEE DE PLUS DE TROIS JOURS OUVRES: DEMANDE AU RESPONSABLE MINIMUM TROIS SEMAINES AVANCE.\nABSENCE DE UN OU DEUX JOURS OUVRES: DEMANDE AU RESPONSABLE MINIMUM CINQ JOURS AVANCE.\nLA DEMANDE INDIQUE LES DATES ET LA PERSONE QUI REPREND LES DOSSIERS URGENTS.\nLE CONGE EST CONSIDERE COMME APPROUVE UNIQUEMENT APRES CONFIRMATION DU RESPONSABLE.\nMALADIE OU URGENCE IMPREVISIBLE: NE SUIT PAS CE DELAI. PREVENIR LE RESPONSABLE D'ESSENTIELLEMENT POSSIBLE.",
+      "text_bytes": 498,
+      "payload_bytes": 14028,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:6828397dbe91b3da989707af36b7f8aa",
+      "name": "03_teletravail.txt",
+      "node": "knowledge@node-b",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-10-01\nMEMBRES EQUIPE TRAVAIL DISTANCE JOURS SEMAINE MAX 2, ACCORD RESPONSABLE. MARDI JOUR BUREAU Fribourg. DEUX JOURS A DISTANCE NON REPORTES SUR SEMAINE SUIVANTE. PRESENCE SITE DEMANDEE VISITE CLIENT OU ATELIER PREPARA. SITUATIONS INDIVIDUELLES DISCUTES DIRECTEUR. RÈGLE PASSE AUTOMATIQUEMENT.",
+      "text_bytes": 333,
+      "payload_bytes": 13592,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:1bc3c2fee579c2ee9eefd72021eb9583",
+      "name": "11_donnees_clients.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nRIVE STOCKE LES RELEVES TRANSMIS PAR LE CLIENT, LE NOM DES SITES ET LES COMPTES DES UTILISATEURS AUTORISES. CLAIRRIVE N'AVOIE PAS DE NUMEROS DE CARTE BANCAIRE POUR AFFICHER LES TABLEAUX DE BORD. LES CLIENTS NE DOIVENT PAS AJOUTER DE DONNEES DE SANTE DANS LES CHAMPS DE COMMENTAIRES.\nUN CLIENT ADMINISTRATEUR PEUT DEMANDER UN EXPORT CSV DESSUS LES PARAMETRES DU COMPTO. LES RELEVES DU SITE Y FIGURENT AVEC LEURS DATE ET LEUR UNITE. POUR UNE DEMANDE DE SUPPRESSION, L'EQUIPE OPERATIONS VERIFIE L'IDENTITE DU DEMANDEUR ET TRANSMET LE DOSSIER A LA DIRECTION.",
+      "text_bytes": 598,
+      "payload_bytes": 14304,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:1220d596a41807bd19ae359fa93d8309",
+      "name": "20_objectifs.txt",
+      "node": "knowledge@node-c",
+      "text": "INDICATEURS INTERNE\nSTATUT : EN VIGUEUR | RÉVISION : 2026-11-01\n\nCLARRIVE suit chaque mois le nombre de nouveaux comptes clients, les demandes de support reçues et le nombre de demandes auxquelles un accusé de réception a été envoyé dans les huit heures ouvrées. Ces indicateurs servent à organiser le travail ; ils ne constituent pas des engagements contractuels.\n\nLa disponibilité du service est calculée à partir des mesures de supervision sur le mois civil. Les périodes de maintenance ne sont pas automatiquement exclues du calcul interne.",
+      "text_bytes": 557,
+      "payload_bytes": 38840,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:d4212777b69495961f4399c2ca0c016d",
+      "name": "19_livraison.txt",
+      "node": "knowledge@node-c",
+      "text": "MISE EN PRODUCTION LOGICIEL\nSTATUT : EN VIGUEUR | REVISION : 2026-10-25\n\nModification relue par deuxième personne avant mise en production. Tests automatiques du dépôt réussis. Pilote livraison vérifie notes changement.\n\nMise en production ordinaire mardi ou jeudi avant 15 h 00 heure suisse. Correction urgente possible autre horaire accord responsable technique. Retour arrière préparé avant chaque mise en production.",
+      "text_bytes": 428,
+      "payload_bytes": 38496,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:d2f6a63d3c9ae211f5bd1b05b0497845",
+      "name": "18_export.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nADMINISTRATEUR CLIENT : TACHETCHELLE\nTéléchargement relevés CSV depuis paramètres compte.\nContient site, date, valeur, unité.\nPas mots de passe ni jetons connexion.\nResponsabilité client : protéger fichiers et les conserver selon ses propres règles.\nDonnées non exportées standard : contacter support@clairrive.example.",
+      "text_bytes": 373,
+      "payload_bytes": 13692,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:eefe92c83069b3daf3c86af05aa02548",
+      "name": "17_import_donnees.txt",
+      "node": "knowledge@node-c",
+      "text": "Fichier import CSV UTF-8 ligne en-tête. Colonnes site date valeur unite. Date AAAA-MM-JJ. Unité m3. Ligne = relevé site date. Contrôle doublons valeurs manquantes avant import. Rive rejette date format erroné. Opérations demande fichier corrigé.",
+      "text_bytes": 252,
+      "payload_bytes": 13380,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:057d6bac59414968c88474d1b42bf906",
+      "name": "16_integration_client.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-10-15\nMISE EN ROUTE : Commence après signature de l'offre et désignation d'un administrateur client.\nOPERATIONS CLIENTS : Planifient une séance de lancement, recueillent la liste des sites, expliquent le format d'import des relevés.\nAVANT OUVERTURE DU COMPTOIR : Le client vérifie l'exactitude des noms de site.\nFIN DE LA MISE EN ROUTE : Un membre des opérations vérifie avec l'administrateur qu'un premier relevé est visible.\nNOÉ BESSON : Suit le dossier jusqu'à cette vérification.",
+      "text_bytes": 532,
+      "payload_bytes": 14132,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:62d1066f3236e010b83f24466504433b",
+      "name": "15_communication_incident.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nINCIDENT P1 : MESSAGE CLIENT\nPREMIER MESSAGE A LA PERSONNE TECH CONFIRMANT L'IMPACT.\nMESSAGE : FONCTIONNALITES TOUCHES + HEURE PROCHAINE MISE A JOUR.\n\nPOINT DE SITUATION REVISIONNAGE AU MINIMUM TOUTES LES 60 MINUTES PENDANT LES HEURES DE SUPPORT, MOI SI LA CAUSE N'EST PAS CONNAITE.\nL'EQUIPE NE PROMET PAS DE RETOUR A LA NORME AVANT ESTIMATION VALIDEE PAR LA PERSONNE TECH RESPONSABLE.",
+      "text_bytes": 429,
+      "payload_bytes": 26188,
+      "chunk_count": 2,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:1a97f9a235d3ba3e90240c4619d43668",
+      "name": "10_sauvegardes.txt",
+      "node": "knowledge@node-c",
+      "text": "SAUVEGARDES RIVE\nSTATUT : EN VIGUEUR | REVISION : 2026-10-20\n\nPRODUCTION SAUVEGARDEES CHAQUE NUIT A 02 H 00 HEURE SUISSE. SAUVEGARDES QUOTIDIENNES CONSERVES PENDANT 30 JOURS. COPIE MENSALE CONSERVEE PENDANT 12 MOIS. CEAUX DURERES CONCERNENT LES SAUVEGARDES PAS LA DURÉE DE CONSERVATION DES DONNEES CLIENT DANS L'APPLICATION.\n\nTECHNIQUE TEST RESTAURATION AU MINIMUM UNE FOIS PAR TRIMESTRE CONSIGNE LA DATE ET LE RESULTAT DANS LE REGISTRE INTERNE. COPIE REPLICEE DU SERVICE N'EST PAS CONSIDEREE COMME UNE SAUVEGARDE INDEPENDANTE.",
+      "text_bytes": 528,
+      "payload_bytes": 38764,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:2f9cc249cf8dd2b6be8a10027f5f5657",
+      "name": "09_incident_securite.txt",
+      "node": "knowledge@node-c",
+      "text": "SECURITE@CLAIRRIVE.EXAMPLE\nSTATUT : EN VIGUEUR | REVISION : 2026-11-10\n\nPERTE ORDINATEUR MESSAGE SUSPECT DIVAGUATION SECRET SIGNALER IMMEDIATEMENT sans attendre.\nDESCRIRE FAITS HEURE SYSTEMES CONCERNES. NE PAS TRANSMETTRE MOT DE PASSE.\n\nSESSION COMPROMISE DETRONNER APPAREIL DU RESEAU SI POSSIBLE SANS DISTRUIRE ELEMENTS UTILES.\nATTENIR INSTRUCTIONS EQUIPE SECURITE. NE PAS ANNONCER CAUSE RESOLUTION CLIENT AVANT VALIDATION.",
+      "text_bytes": 424,
+      "payload_bytes": 38496,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:364069c296168d128ebe527bb6715116",
+      "name": "14_priorites_incident.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nINCIDENT P1 : Indisponibilité complète Rive tous clients ou exposition confirmée données. Personne d'astreinte technique prévient immédiatement direction et équipe sécurité si données en cause.\nINCIDENT P2 : Fonction importante ou plusieurs clients, service partiellement utilisable. Defaut mineur sans impact travail principal classé P3. Niveaux priorites décrivent impact ; ne promettent pas délai résolution.",
+      "text_bytes": 469,
+      "payload_bytes": 13964,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:992cb0228d4574927749d9e55d66edf3",
+      "name": "12_offres.txt",
+      "node": "knowledge@node-c",
+      "text": "OFFRES RIVE STATUT EN VIGUEUR REVISION 2026-10-01\nRive Essentiel: site + jusqu'à 5 comptes utilisateurs.\nRive Equipe: jusqu'à 5 sites + 20 comptes utilisateurs.\nToutes deux incluent export CSV et assistance email.\nTarif et durée du contrat dans l'offre signée par le client.\nFiche décrit les capacités des offres.\nNe fixe pas un prix universel.\nNe remplace pas les conditions contractuelles.",
+      "text_bytes": 397,
+      "payload_bytes": 13756,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:77b273210750a8f2c2857724550abae8",
+      "name": "07_acces.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nTOUT ACCES SERVICE INTERNE REQUIET COMPTE INDIVIDUEL.\nAUTHENTIFICATION MULTIFACTEUR OBLIGATOIRE MESSENGER ET DEPOT CODE.\nCOMPTES PARTAGES NON UTILISES POUR CES DEUX SERVICES.\n\nDEMANDE D'ACCES : SERVICE, RAISON PROFESSIONNELLE, DATE FIN TEMPORAIRE.\nINES FAVRE OU EQUIPE SECTEURE CONFIRME ACCES APRES VALIDATION RESPONSABLE.\nPARTIE A LA DATE FIN RETIRER ACCES.",
+      "text_bytes": 402,
+      "payload_bytes": 26096,
+      "chunk_count": 2,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:f8c33d65956b4cc0dda32487e9a3b750",
+      "name": "06_achats.txt",
+      "node": "knowledge@node-c",
+      "text": "ACHATS ET MATERIEL\nSTATUT : EN VIGUEUR | REVISION : 2026-11-01\n\nACHAT MATIEREL <200 CHF> VALIDATION EQUIPE RESPONSABLE AVANT COMMANDE. >ACHAT >200 CHF> ACCORD PRALABLE MAYA ROCHAT. >PRIX CONSIDERE = TOTAL COMMANDE HORS LIVRAISONS.\n\nORDINATEUR PROFESSIONNEL PROPRIETE CLAIRRIVE. >PERTE IMMEDIATEMENT DECLARER EQUIPE SECURITE MENEE RECHERCHE EN COURS.",
+      "text_bytes": 349,
+      "payload_bytes": 38280,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:f4e917d06106ee38d1c146a1fa6c8683",
+      "name": "05_frais.txt",
+      "node": "knowledge@node-c",
+      "text": "FRAIS PROFESSIONNELS REMBOURSEMENT\nSTATUT : EN VIGUEUR | REVISION : 2026-09-15\n\nDEPLACEMENTS SWITZERLAND\nClairrive rembourse billet transport public classe 2e justificatif. Repas jour 1 jour max 25 CHF justificatif.\n\nNOTE FRAIS OPERATIONS@clairrive.example au plus tard 5eme jour ouvré mois suivant. Achats matériel informatique suivent procédure achat pas cette procédure repas.",
+      "text_bytes": 383,
+      "payload_bytes": 38368,
+      "chunk_count": 3,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:fe53f2a675c7e1494f64e93da5e2f81a",
+      "name": "21_projet_riviere.txt",
+      "node": "knowledge@node-c",
+      "text": "PROJET RIVIERE - NOTE DE LANCEMENT\nSTATUT : EN VIGUEUR | REVISION : 2026-11-12\nLE PROJET RIVIERE CONCERNE LA MIS EN ROUTE D'UN CLIENT FICTIF NOMME ATELIER DU PARC. L'OFFRE CHOISIE EST RIVE EQUIPE. LE CLIENT PREVIENT TROIS SITES : NORD, CENTRE ET SUD. LA SEANCE DE LANCEMENT EST FIXEE AU 8 DECEMBRE 2026.\nNOE BESSON COORDONE LA MIS EN ROUTE COTE CLAIRRIVE. LA PREMIERE LIVRAISON DE DONNEES EST ATTENDUE AU FORMAT CSV LE 4 DECEMBRE 2026. LES DATES SONT DES JALONS PREVUS, PAS LA CONFIRMATION QUE LES ACTIONS ONT ETES REALISEES.",
+      "text_bytes": 525,
+      "payload_bytes": 14108,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:c36f453fcc0ee6386dc0c3c47b88a57a",
+      "name": "02_organisation.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nMAYA ROCHEAT DIRIGE CLAIRRIVE ET APPROUVE LES DEPENSES EXCEPTIONNELLES. NOE BESSON COORDONE OPERATIONS CLIENTES ; IL ATTRIBUE DEMANDES ET SUIT MISES EN ROUTE. INES FAVRE EST RESPONSABLE DE SECURITE ET D'ACCES. LEO MARCHAND COORDONE DEVELOPPEMENT DU PRODUIT RIVE.\nUNE PERSONNE DE REFERENCE PEUT ETRE ABSENTE. EN SON ABSENCE, LES DEMANDES DE SECURITE VAENT A L'ADRESSE COLLECTIVE SECURITE@CLAIRRIVE.EXAMPLE. POUR LE SUIVI CLIENT, UTILISER OPERATIONS@CLAIRRIVE.EXAMPLE OULTR QUE UNE ADRESSE PERSONNELLE.",
+      "text_bytes": 544,
+      "payload_bytes": 14156,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:8d77faff8638e863017262e2daa80494",
+      "name": "01_entreprise.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-11-01\nCLAIRRIVE SA : Entreprise fictive de neuf personnes basée à Fribourg. Aide petites structures suivre consommation d'eau via tableau de bord nommé Rive. Vend accès logiciel, accompagne mise en route. Ne vend pas compteurs, ne met pas en place matériel.\nEquipe : Direction, Operations clients, Developpement, Sécurité. Langue interne : français. Certains supports clients traduits en allemand. Noms et adresses du corpus fictifs.",
+      "text_bytes": 479,
+      "payload_bytes": 13980,
+      "chunk_count": 1,
+      "compression": "caveman"
+    },
+    {
+      "id": "version:6828397dbe91b3da989707af36b7f8aa",
+      "name": "03_teletravail.txt",
+      "node": "knowledge@node-c",
+      "text": "STATUT : EN VIGUEUR | REVISION : 2026-10-01\nMEMBRES EQUIPE TRAVAIL DISTANCE JOURS SEMAINE MAX 2, ACCORD RESPONSABLE. MARDI JOUR BUREAU Fribourg. DEUX JOURS A DISTANCE NON REPORTES SUR SEMAINE SUIVANTE. PRESENCE SITE DEMANDEE VISITE CLIENT OU ATELIER PREPARA. SITUATIONS INDIVIDUELLES DISCUTES DIRECTEUR. RÈGLE PASSE AUTOMATIQUEMENT.",
+      "text_bytes": 333,
+      "payload_bytes": 13592,
+      "chunk_count": 1,
+      "compression": "caveman"
+    }
+  ]
+}

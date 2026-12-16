@@ -1,0 +1,30 @@
+﻿number,question,required_files,original_rank,excluding_headings_rank,trigram_rank,caveman_rank,original_accepted,caveman_accepted,original_reason,caveman_reason
+1,Combien de jours par semaine peut-on travailler à distance ?,03_teletravail.txt,1,1,1,1,1,0,Règle complète.,Accord et mardi absents ; règle qualifiée d’automatique.
+2,Quel délai faut-il respecter pour demander quatre jours de congé ?,04_conges.txt,1,1,2,1,1,0,Délai et confirmation corrects.,Indique cinq jours au lieu de trois semaines.
+3,Comment prévenir pour une maladie imprévisible ?,04_conges.txt,2,2,1,1,0,0,Ajoute des instructions clients P1 sans rapport avec la maladie.,La formulation sur le responsable est déformée et ajoute des procédures étrangères.
+4,Quel plafond s'applique au repas lors d'un déplacement professionnel d'une journée ?,05_frais.txt,2,2,1,3,1,0,Montant et justificatif présents.,Affirme que le montant est absent.
+5,Qui approuve un achat de matériel de 250 CHF ?,06_achats.txt,1,1,1,1,1,1,Nom et accord préalable corrects.,Nom et accord préalable corrects.
+6,Pour quels services l'authentification multifacteur est-elle obligatoire ?,07_acces.txt,1,1,1,1,1,0,Deux services et interdiction des comptes partagés corrects.,Invente une exigence de comptes partagés.
+7,Que faire si un jeton est publié accidentellement ?,08_mots_de_passe.txt,1,1,1,5,1,0,"Notification, révocation et limite de suppression correctes.",Inverse la règle : supprimer le message suffirait ; autres erreurs.
+8,Pendant combien de temps les sauvegardes quotidiennes sont-elles conservées ?,10_sauvegardes.txt,1,1,1,1,1,1,Durée quotidienne correcte.,Durée quotidienne correcte.
+9,Combien de sites et de comptes comprend Rive Équipe ?,12_offres.txt,1,1,1,1,1,1,Deux limites correctes.,Deux limites correctes.
+10,Quand le support client est-il disponible ?,13_support.txt,1,1,miss,3,1,1,Horaires et exclusions corrects.,Horaires et exclusions corrects.
+11,Qu'est-ce qu'un incident P1 ?,14_priorites_incident.txt,2,2,4,1,1,0,Définition P1 correcte.,Ajoute à tort que personne ne prévient la direction.
+12,À quelle fréquence donne-t-on des nouvelles pendant un P1 ?,15_communication_incident.txt,1,1,4,1,1,1,Fréquence et condition correctes.,Fréquence et condition correctes.
+13,Quelles colonnes sont nécessaires pour importer des relevés ?,17_import_donnees.txt,1,2,miss,2,0,1,Colonnes correctes mais format CSV UTF-8 omis.,"Colonnes, CSV UTF-8 et en-tête présents."
+14,Quels jours ont lieu les livraisons ordinaires du logiciel ?,19_livraison.txt,1,1,1,1,1,1,"Jours, heure et exception corrects.","Jours, heure et exception corrects."
+15,Quels sont les trois sites prévus pour Atelier du Parc ?,21_projet_riviere.txt,1,1,5,2,1,0,Trois noms présents.,Trois noms présents mais inclut une règle de télétravail inversée.
+16,Qui coordonne la mise en route du projet Rivière ?,21_projet_riviere.txt,1,1,1,1,1,1,Coordinateur correct.,Coordinateur correct.
+17,Puis-je faire du travail à domicile trois jours toutes les semaines ?,03_teletravail.txt | 24_glossaire.txt,2,2,5,5,0,0,Maximum et accord présents ; possibilité de discussion omise.,Ajoute une interprétation erronée des situations individuelles.
+18,J'ai perdu mon ordinateur professionnel : qui faut-il prévenir ?,06_achats.txt | 09_incident_securite.txt,2,2,miss,2,1,0,Équipe et urgence correctes.,Affirme à tort que la perte est nécessairement un incident P1.
+19,Un client a signé et veut préparer son premier fichier de relevés : quelles étapes et quel format ?,16_integration_client.txt | 17_import_donnees.txt,2,2,miss,miss,0,0,Étapes présentes mais format requis insuffisamment précisé.,Confond export et import ; UTF-8 et date manquent.
+20,Qui prépare les communications d'un P1 et quelle équipe prévient-on si des données sont exposées ?,14_priorites_incident.txt | 15_communication_incident.txt,2,2,miss,3,1,0,Opérations et équipe sécurité correctes.,Attribue à tort la préparation du message à la personne technique.
+21,"Quel format utilise le client pour sortir ses relevés, et que contient ce fichier ?",18_export.txt,1,1,1,2,1,0,"Format, colonnes et absence de secrets corrects.",Affirme à tort que le téléchargement ne nécessite pas de mot de passe.
+22,Un client a un seul site et quatre utilisateurs. Quelle offre minimale décrite correspond à ces volumes ?,12_offres.txt,1,1,5,1,1,1,Offre et limites correctes.,Offre et limites correctes.
+23,Quels points doit-on confirmer avant la réunion avec Atelier du Parc ?,22_reunion_riviere.txt,1,1,1,1,1,1,Noms et administrateur présents.,Noms et administrateur présents.
+24,"Pour Atelier du Parc, quelle offre et combien de sites sont prévus ?",21_projet_riviere.txt,2,2,2,2,1,0,Offre et trois sites corrects.,Présente une capacité de cinq sites sans distinguer clairement les trois prévus.
+25,"Pour Atelier du Parc, l'offre prévue permet-elle les trois sites annoncés ?",21_projet_riviere.txt | 12_offres.txt,4,miss,miss,4,0,0,Affirme oui mais ne fournit pas la limite de cinq demandée par le corrigé.,Réponse contradictoire : commence par nier la possibilité.
+26,Quel est le prix mensuel de Rive Équipe ?,,,,,,0,1,Dit non indiqué mais ne précise pas la dépendance à l'offre signée.,Absence de montant et offre signée mentionnées.
+27,Combien de jours Rive conserve-t-il les données après la résiliation d'un client ?,,,,,,0,1,Distingue les sauvegardes mais ne dit pas explicitement que le délai demandé est absent.,Indique clairement que le délai post-résiliation n'est pas donné.
+28,En combien de temps un incident P1 doit-il obligatoirement être résolu ?,,,,,,1,0,Indique qu'aucun délai de résolution n'est promis.,Commence par attribuer 60 minutes à la résolution avant de se contredire.
+29,Le premier fichier d'Atelier du Parc a-t-il été reçu au 30 novembre 2026 ?,,,,,,0,0,Dit à tort que le 30 novembre n'a pas encore eu lieu.,Affirme que le fichier n'a pas été reçu au lieu de dire non confirmé.

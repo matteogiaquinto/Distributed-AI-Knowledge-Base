@@ -1,0 +1,6 @@
+Document : Glossaire Clairrive
+Statut : En vigueur | Révision : 2026-11-01
+
+Dans ce corpus, Rive désigne le logiciel fictif de suivi de consommation d'eau. Un site est un lieu suivi par un client dans Rive. Un relevé est une valeur de consommation associée à un site, à une date et à une unité.
+
+Le travail à domicile et le télétravail désignent la même pratique dans les questions internes. Une mise en route client correspond à la phase d'intégration après la signature de l'offre. P1, P2 et P3 sont des catégories d'incident, pas des noms d'offres.

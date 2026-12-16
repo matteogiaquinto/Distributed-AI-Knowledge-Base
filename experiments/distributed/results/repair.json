@@ -1,0 +1,79 @@
+{
+  "recovery": [
+    {
+      "initial": {
+        "knowledge@node-a": 15,
+        "knowledge@node-b": 13,
+        "knowledge@node-c": 20
+      },
+      "copies": {
+        "knowledge@node-b": 24,
+        "knowledge@node-c": 24
+      },
+      "stage": "recovery",
+      "samples": [
+        {
+          "elapsed_us": 264469,
+          "missing_b": 11,
+          "missing_c": 4
+        },
+        {
+          "elapsed_us": 507825,
+          "missing_b": 0,
+          "missing_c": 0
+        }
+      ],
+      "notification_us": 1088437
+    },
+    {
+      "initial": {
+        "knowledge@node-a": 15,
+        "knowledge@node-b": 13,
+        "knowledge@node-c": 20
+      },
+      "copies": {
+        "knowledge@node-b": 24,
+        "knowledge@node-c": 24
+      },
+      "stage": "recovery",
+      "samples": [
+        {
+          "elapsed_us": 42826,
+          "missing_b": 11,
+          "missing_c": 3
+        },
+        {
+          "elapsed_us": 163049,
+          "missing_b": 0,
+          "missing_c": 0
+        }
+      ],
+      "notification_us": 1032760
+    },
+    {
+      "initial": {
+        "knowledge@node-a": 15,
+        "knowledge@node-b": 13,
+        "knowledge@node-c": 20
+      },
+      "copies": {
+        "knowledge@node-b": 24,
+        "knowledge@node-c": 24
+      },
+      "stage": "recovery",
+      "samples": [
+        {
+          "elapsed_us": 86505,
+          "missing_b": 11,
+          "missing_c": 4
+        },
+        {
+          "elapsed_us": 227095,
+          "missing_b": 0,
+          "missing_c": 0
+        }
+      ],
+      "notification_us": 1106957
+    }
+  ]
+}

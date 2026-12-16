@@ -1,0 +1,6 @@
+Document : Guide interne de recherche documentaire
+Statut : En vigueur | Révision : 2026-11-20
+
+Lorsqu'une question porte sur une règle interne, consulter la version en vigueur à la date demandée et mentionner le titre de la source. Une règle historique ne doit pas être présentée comme la règle actuelle sans préciser sa période de validité.
+
+Si aucune source ne permet de répondre, indiquer que l'information est absente. Ne pas déduire un tarif, un délai de résolution ou une approbation à partir d'un objectif interne.

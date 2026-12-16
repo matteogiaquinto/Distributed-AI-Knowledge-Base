@@ -1,0 +1,6 @@
+Document : Rôles et personnes de référence
+Statut : En vigueur | Révision : 2026-11-01
+
+Maya Rochat dirige Clairrive et approuve les dépenses exceptionnelles. Noé Besson coordonne les opérations clients ; il attribue les demandes et suit les mises en route. Inès Favre est responsable de la sécurité et des accès. Léo Marchand coordonne le développement du produit Rive.
+
+Une personne de référence peut être absente. En son absence, les demandes de sécurité vont à l'adresse collective securite@clairrive.example. Pour le suivi client, utiliser operations@clairrive.example plutôt qu'une adresse personnelle.

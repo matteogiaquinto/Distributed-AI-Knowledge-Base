@@ -1,0 +1,6 @@
+Document : Priorités des incidents de service
+Statut : En vigueur | Révision : 2026-11-01
+
+Un incident P1 correspond à une indisponibilité complète de Rive pour tous les clients ou à une exposition confirmée de données. La personne d'astreinte technique prévient immédiatement la direction et l'équipe sécurité si des données sont en cause.
+
+Un incident P2 touche une fonction importante ou plusieurs clients, mais le service reste partiellement utilisable. Un défaut mineur sans impact sur le travail principal est classé P3. Les niveaux de priorité décrivent l'impact ; ils ne promettent pas de délai de résolution.

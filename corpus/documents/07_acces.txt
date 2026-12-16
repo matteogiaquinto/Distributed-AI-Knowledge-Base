@@ -1,0 +1,6 @@
+Document : Accès aux services internes
+Statut : En vigueur | Révision : 2026-11-01
+
+Tout accès à un service interne requiert un compte individuel. L'authentification multifacteur est obligatoire pour la messagerie et le dépôt de code. Les comptes partagés ne doivent pas être utilisés pour ces deux services.
+
+Une demande d'accès indique le service, la raison professionnelle et la date de fin prévue si l'accès est temporaire. Inès Favre ou l'équipe sécurité confirme l'accès après validation du responsable concerné. Un départ doit être signalé avant la date de fin afin de retirer les accès.

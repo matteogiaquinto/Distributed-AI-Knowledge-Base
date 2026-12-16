@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-10",
+  "baseline_commit": "d9148feb5ced45de3ac9784f48d7351358c3ebb8",
+  "corpus": "24 fichiers de corpus/documents, 29 questions de corpus/evaluation.md ; question historique 30 exclue",
+  "evaluation_sha256": "b83fd4f155edfc963ff3e5a56846fcd472b959001f7841bcfd5abf52d1c792cd",
+  "generation_model": "qwen3.5:2b",
+  "generation_model_sha256": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+  "embedding_model": "qwen3-embedding:0.6b",
+  "embedding_model_sha256": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+  "gpu": "NVIDIA GeForce RTX 5070, 12227 MiB",
+  "generation_options": {"temperature": 0, "num_predict": 512, "think": false},
+  "compression_options": {"temperature": 0, "num_predict": 2048, "think": false},
+  "retrieval": "top 5 passages par similarité cosinus, dédoublonnage des copies",
+  "replication": "deux copies par document, sur trois volumes isolés par condition",
+  "ordering": "questions identiques, ordre des conditions alterné, une réponse par condition et question",
+  "review": "un évaluateur non aveugle ; grille binaire stricte définie après observation ; révisions et justifications documentées dans manual_review.json",
+  "storage_measure": "tailles logiques des trois fichiers DETS après import ; pas une mesure d'espace physique alloué ou de coût total du matériel",
+  "cave_source": "https://github.com/JuliusBrussee/caveman/blob/main/skills/ultracave/SKILL.md",
+  "cave_usage": "adaptation d'un prompt inspiré des règles ultracave à la reformulation de documents ; le skill n'est pas installé ni exécuté comme logiciel",
+  "answers_sources_note": "Lors de l'exécution, le champ des sources retournées a remplacé le champ des sources attendues dans le journal JSON. Les sources attendues sont reconstruites pour l'analyse depuis corpus/evaluation.md et le script a été corrigé pour les prochaines exécutions."
+}

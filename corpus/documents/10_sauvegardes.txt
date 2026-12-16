@@ -1,0 +1,6 @@
+Document : Sauvegardes de Rive
+Statut : En vigueur | Révision : 2026-10-20
+
+Les données de production de Rive sont sauvegardées chaque nuit à 02 h 00, heure suisse. Les sauvegardes quotidiennes sont conservées pendant 30 jours. Une copie mensuelle est conservée pendant 12 mois. Ces durées concernent les sauvegardes, pas la durée de conservation des données client dans l'application.
+
+L'équipe technique teste une restauration au moins une fois par trimestre et consigne la date et le résultat dans le registre interne. Une copie répliquée du service n'est pas considérée comme une sauvegarde indépendante.

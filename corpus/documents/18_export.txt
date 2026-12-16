@@ -1,0 +1,6 @@
+Document : Export des relevés
+Statut : En vigueur | Révision : 2026-11-01
+
+Un administrateur client peut télécharger les relevés au format CSV depuis les paramètres du compte. L'export contient le site, la date, la valeur et l'unité. Il ne contient pas les mots de passe ni les jetons de connexion.
+
+Le client est responsable de protéger les fichiers exportés et de les conserver selon ses propres règles. Pour les données qui ne figurent pas dans l'export standard, contacter support@clairrive.example.

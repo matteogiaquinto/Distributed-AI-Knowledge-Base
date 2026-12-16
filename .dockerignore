@@ -1,0 +1,7 @@
+_build
+deps
+frontend/node_modules
+frontend/.npm-cache
+frontend/dist
+data
+.git

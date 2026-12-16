@@ -1,0 +1,5 @@
+{
+  "description": "Longueurs logiques des fichiers /data/documents.dets en octets, relevées par stat après import de 24 documents ; chaque cluster dispose de trois volumes propres.",
+  "normal": [962073, 830949, 1289753],
+  "caveman": [437417, 437417, 648778]
+}

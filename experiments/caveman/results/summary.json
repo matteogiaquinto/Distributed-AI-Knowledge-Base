@@ -1,0 +1,805 @@
+{
+  "metrics": {
+    "normal": {
+      "documents": 24,
+      "copies": 48,
+      "text_bytes": 14109,
+      "gzip_bytes": 8978,
+      "payload_bytes_unique": 934048,
+      "chunk_count": 72,
+      "dets_file_bytes": 3082775,
+      "sources_all": 25,
+      "sources_any": 25,
+      "answer_correct": 21,
+      "median_seconds": 2.048,
+      "coverage": [
+        {
+          "number": 1,
+          "required": [
+            "03_teletravail.txt"
+          ],
+          "got": [
+            "03_teletravail.txt",
+            "03_teletravail.txt",
+            "04_conges.txt",
+            "20_objectifs.txt",
+            "24_glossaire.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 2,
+          "required": [
+            "04_conges.txt"
+          ],
+          "got": [
+            "04_conges.txt",
+            "04_conges.txt",
+            "04_conges.txt",
+            "07_acces.txt",
+            "03_teletravail.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 3,
+          "required": [
+            "04_conges.txt"
+          ],
+          "got": [
+            "15_communication_incident.txt",
+            "04_conges.txt",
+            "08_mots_de_passe.txt",
+            "04_conges.txt",
+            "15_communication_incident.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 4,
+          "required": [
+            "05_frais.txt"
+          ],
+          "got": [
+            "24_glossaire.txt",
+            "05_frais.txt",
+            "03_teletravail.txt",
+            "05_frais.txt",
+            "04_conges.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 5,
+          "required": [
+            "06_achats.txt"
+          ],
+          "got": [
+            "06_achats.txt",
+            "06_achats.txt",
+            "05_frais.txt",
+            "05_frais.txt",
+            "16_integration_client.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 6,
+          "required": [
+            "07_acces.txt"
+          ],
+          "got": [
+            "07_acces.txt",
+            "07_acces.txt",
+            "22_reunion_riviere.txt",
+            "13_support.txt",
+            "08_mots_de_passe.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 7,
+          "required": [
+            "08_mots_de_passe.txt"
+          ],
+          "got": [
+            "08_mots_de_passe.txt",
+            "15_communication_incident.txt",
+            "09_incident_securite.txt",
+            "14_priorites_incident.txt",
+            "16_integration_client.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 8,
+          "required": [
+            "10_sauvegardes.txt"
+          ],
+          "got": [
+            "10_sauvegardes.txt",
+            "10_sauvegardes.txt",
+            "15_communication_incident.txt",
+            "20_objectifs.txt",
+            "10_sauvegardes.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 9,
+          "required": [
+            "12_offres.txt"
+          ],
+          "got": [
+            "12_offres.txt",
+            "24_glossaire.txt",
+            "21_projet_riviere.txt",
+            "11_donnees_clients.txt",
+            "12_offres.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 10,
+          "required": [
+            "13_support.txt"
+          ],
+          "got": [
+            "13_support.txt",
+            "22_reunion_riviere.txt",
+            "15_communication_incident.txt",
+            "16_integration_client.txt",
+            "13_support.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 11,
+          "required": [
+            "14_priorites_incident.txt"
+          ],
+          "got": [
+            "15_communication_incident.txt",
+            "14_priorites_incident.txt",
+            "15_communication_incident.txt",
+            "14_priorites_incident.txt",
+            "09_incident_securite.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 12,
+          "required": [
+            "15_communication_incident.txt"
+          ],
+          "got": [
+            "15_communication_incident.txt",
+            "15_communication_incident.txt",
+            "14_priorites_incident.txt",
+            "14_priorites_incident.txt",
+            "15_communication_incident.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 13,
+          "required": [
+            "17_import_donnees.txt"
+          ],
+          "got": [
+            "17_import_donnees.txt",
+            "17_import_donnees.txt",
+            "17_import_donnees.txt",
+            "18_export.txt",
+            "18_export.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 14,
+          "required": [
+            "19_livraison.txt"
+          ],
+          "got": [
+            "19_livraison.txt",
+            "19_livraison.txt",
+            "05_frais.txt",
+            "20_objectifs.txt",
+            "22_reunion_riviere.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 15,
+          "required": [
+            "21_projet_riviere.txt"
+          ],
+          "got": [
+            "21_projet_riviere.txt",
+            "22_reunion_riviere.txt",
+            "03_teletravail.txt",
+            "12_offres.txt",
+            "14_priorites_incident.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 16,
+          "required": [
+            "21_projet_riviere.txt"
+          ],
+          "got": [
+            "21_projet_riviere.txt",
+            "21_projet_riviere.txt",
+            "22_reunion_riviere.txt",
+            "02_organisation.txt",
+            "21_projet_riviere.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 17,
+          "required": [
+            "03_teletravail.txt",
+            "24_glossaire.txt"
+          ],
+          "got": [
+            "03_teletravail.txt",
+            "24_glossaire.txt",
+            "03_teletravail.txt",
+            "20_objectifs.txt",
+            "10_sauvegardes.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 18,
+          "required": [
+            "06_achats.txt",
+            "09_incident_securite.txt"
+          ],
+          "got": [
+            "06_achats.txt",
+            "09_incident_securite.txt",
+            "09_incident_securite.txt",
+            "08_mots_de_passe.txt",
+            "18_export.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 19,
+          "required": [
+            "16_integration_client.txt",
+            "17_import_donnees.txt"
+          ],
+          "got": [
+            "17_import_donnees.txt",
+            "16_integration_client.txt",
+            "22_reunion_riviere.txt",
+            "16_integration_client.txt",
+            "18_export.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 20,
+          "required": [
+            "14_priorites_incident.txt",
+            "15_communication_incident.txt"
+          ],
+          "got": [
+            "15_communication_incident.txt",
+            "14_priorites_incident.txt",
+            "15_communication_incident.txt",
+            "18_export.txt",
+            "08_mots_de_passe.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 21,
+          "required": [
+            "18_export.txt"
+          ],
+          "got": [
+            "18_export.txt",
+            "18_export.txt",
+            "11_donnees_clients.txt",
+            "11_donnees_clients.txt",
+            "17_import_donnees.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 22,
+          "required": [
+            "12_offres.txt"
+          ],
+          "got": [
+            "12_offres.txt",
+            "16_integration_client.txt",
+            "11_donnees_clients.txt",
+            "20_objectifs.txt",
+            "07_acces.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 23,
+          "required": [
+            "22_reunion_riviere.txt"
+          ],
+          "got": [
+            "22_reunion_riviere.txt",
+            "03_teletravail.txt",
+            "16_integration_client.txt",
+            "21_projet_riviere.txt",
+            "09_incident_securite.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 24,
+          "required": [
+            "21_projet_riviere.txt"
+          ],
+          "got": [
+            "22_reunion_riviere.txt",
+            "21_projet_riviere.txt",
+            "03_teletravail.txt",
+            "12_offres.txt",
+            "12_offres.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 25,
+          "required": [
+            "21_projet_riviere.txt",
+            "12_offres.txt"
+          ],
+          "got": [
+            "21_projet_riviere.txt",
+            "22_reunion_riviere.txt",
+            "03_teletravail.txt",
+            "12_offres.txt",
+            "16_integration_client.txt"
+          ],
+          "all": true,
+          "any": true
+        }
+      ]
+    },
+    "caveman": {
+      "documents": 24,
+      "copies": 48,
+      "text_bytes": 10861,
+      "gzip_bytes": 7345,
+      "payload_bytes_unique": 531096,
+      "chunk_count": 40,
+      "dets_file_bytes": 1523612,
+      "sources_all": 24,
+      "sources_any": 25,
+      "answer_correct": 12,
+      "median_seconds": 2.238,
+      "coverage": [
+        {
+          "number": 1,
+          "required": [
+            "03_teletravail.txt"
+          ],
+          "got": [
+            "03_teletravail.txt",
+            "04_conges.txt",
+            "20_objectifs.txt",
+            "13_support.txt",
+            "10_sauvegardes.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 2,
+          "required": [
+            "04_conges.txt"
+          ],
+          "got": [
+            "04_conges.txt",
+            "15_communication_incident.txt",
+            "03_teletravail.txt",
+            "10_sauvegardes.txt",
+            "13_support.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 3,
+          "required": [
+            "04_conges.txt"
+          ],
+          "got": [
+            "04_conges.txt",
+            "09_incident_securite.txt",
+            "09_incident_securite.txt",
+            "15_communication_incident.txt",
+            "14_priorites_incident.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 4,
+          "required": [
+            "05_frais.txt"
+          ],
+          "got": [
+            "03_teletravail.txt",
+            "10_sauvegardes.txt",
+            "05_frais.txt",
+            "07_acces.txt",
+            "15_communication_incident.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 5,
+          "required": [
+            "06_achats.txt"
+          ],
+          "got": [
+            "06_achats.txt",
+            "06_achats.txt",
+            "05_frais.txt",
+            "05_frais.txt",
+            "09_incident_securite.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 6,
+          "required": [
+            "07_acces.txt"
+          ],
+          "got": [
+            "07_acces.txt",
+            "07_acces.txt",
+            "22_reunion_riviere.txt",
+            "09_incident_securite.txt",
+            "09_incident_securite.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 7,
+          "required": [
+            "08_mots_de_passe.txt"
+          ],
+          "got": [
+            "09_incident_securite.txt",
+            "09_incident_securite.txt",
+            "14_priorites_incident.txt",
+            "19_livraison.txt",
+            "08_mots_de_passe.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 8,
+          "required": [
+            "10_sauvegardes.txt"
+          ],
+          "got": [
+            "10_sauvegardes.txt",
+            "20_objectifs.txt",
+            "10_sauvegardes.txt",
+            "15_communication_incident.txt",
+            "04_conges.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 9,
+          "required": [
+            "12_offres.txt"
+          ],
+          "got": [
+            "12_offres.txt",
+            "24_glossaire.txt",
+            "01_entreprise.txt",
+            "11_donnees_clients.txt",
+            "02_organisation.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 10,
+          "required": [
+            "13_support.txt"
+          ],
+          "got": [
+            "15_communication_incident.txt",
+            "22_reunion_riviere.txt",
+            "13_support.txt",
+            "20_objectifs.txt",
+            "07_acces.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 11,
+          "required": [
+            "14_priorites_incident.txt"
+          ],
+          "got": [
+            "14_priorites_incident.txt",
+            "09_incident_securite.txt",
+            "15_communication_incident.txt",
+            "24_glossaire.txt",
+            "09_incident_securite.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 12,
+          "required": [
+            "15_communication_incident.txt"
+          ],
+          "got": [
+            "15_communication_incident.txt",
+            "15_communication_incident.txt",
+            "09_incident_securite.txt",
+            "22_reunion_riviere.txt",
+            "14_priorites_incident.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 13,
+          "required": [
+            "17_import_donnees.txt"
+          ],
+          "got": [
+            "11_donnees_clients.txt",
+            "17_import_donnees.txt",
+            "16_integration_client.txt",
+            "18_export.txt",
+            "20_objectifs.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 14,
+          "required": [
+            "19_livraison.txt"
+          ],
+          "got": [
+            "19_livraison.txt",
+            "20_objectifs.txt",
+            "05_frais.txt",
+            "19_livraison.txt",
+            "22_reunion_riviere.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 15,
+          "required": [
+            "21_projet_riviere.txt"
+          ],
+          "got": [
+            "22_reunion_riviere.txt",
+            "21_projet_riviere.txt",
+            "16_integration_client.txt",
+            "12_offres.txt",
+            "03_teletravail.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 16,
+          "required": [
+            "21_projet_riviere.txt"
+          ],
+          "got": [
+            "21_projet_riviere.txt",
+            "22_reunion_riviere.txt",
+            "02_organisation.txt",
+            "24_glossaire.txt",
+            "01_entreprise.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 17,
+          "required": [
+            "03_teletravail.txt",
+            "24_glossaire.txt"
+          ],
+          "got": [
+            "03_teletravail.txt",
+            "04_conges.txt",
+            "20_objectifs.txt",
+            "10_sauvegardes.txt",
+            "24_glossaire.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 18,
+          "required": [
+            "06_achats.txt",
+            "09_incident_securite.txt"
+          ],
+          "got": [
+            "06_achats.txt",
+            "09_incident_securite.txt",
+            "09_incident_securite.txt",
+            "14_priorites_incident.txt",
+            "10_sauvegardes.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 19,
+          "required": [
+            "16_integration_client.txt",
+            "17_import_donnees.txt"
+          ],
+          "got": [
+            "16_integration_client.txt",
+            "22_reunion_riviere.txt",
+            "18_export.txt",
+            "11_donnees_clients.txt",
+            "20_objectifs.txt"
+          ],
+          "all": false,
+          "any": true
+        },
+        {
+          "number": 20,
+          "required": [
+            "14_priorites_incident.txt",
+            "15_communication_incident.txt"
+          ],
+          "got": [
+            "14_priorites_incident.txt",
+            "09_incident_securite.txt",
+            "15_communication_incident.txt",
+            "09_incident_securite.txt",
+            "15_communication_incident.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 21,
+          "required": [
+            "18_export.txt"
+          ],
+          "got": [
+            "11_donnees_clients.txt",
+            "18_export.txt",
+            "22_reunion_riviere.txt",
+            "16_integration_client.txt",
+            "24_glossaire.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 22,
+          "required": [
+            "12_offres.txt"
+          ],
+          "got": [
+            "12_offres.txt",
+            "16_integration_client.txt",
+            "20_objectifs.txt",
+            "07_acces.txt",
+            "14_priorites_incident.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 23,
+          "required": [
+            "22_reunion_riviere.txt"
+          ],
+          "got": [
+            "22_reunion_riviere.txt",
+            "16_integration_client.txt",
+            "22_reunion_riviere.txt",
+            "15_communication_incident.txt",
+            "21_projet_riviere.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 24,
+          "required": [
+            "21_projet_riviere.txt"
+          ],
+          "got": [
+            "22_reunion_riviere.txt",
+            "21_projet_riviere.txt",
+            "12_offres.txt",
+            "16_integration_client.txt",
+            "03_teletravail.txt"
+          ],
+          "all": true,
+          "any": true
+        },
+        {
+          "number": 25,
+          "required": [
+            "21_projet_riviere.txt",
+            "12_offres.txt"
+          ],
+          "got": [
+            "22_reunion_riviere.txt",
+            "21_projet_riviere.txt",
+            "16_integration_client.txt",
+            "12_offres.txt",
+            "22_reunion_riviere.txt"
+          ],
+          "all": true,
+          "any": true
+        }
+      ]
+    }
+  },
+  "paired": {
+    "both": 9,
+    "normal_only": 12,
+    "caveman_only": 3,
+    "neither": 5
+  },
+  "reductions": {
+    "text_pct": 23,
+    "payload_pct": 43.1,
+    "dets_pct": 50.6
+  }
+}

@@ -1,0 +1,6 @@
+Document : Projet fictif Rivière — note de lancement
+Statut : En vigueur | Révision : 2026-11-12
+
+Le projet Rivière concerne la mise en route d'un client fictif nommé Atelier du Parc. L'offre choisie est Rive Équipe. Le client prévoit trois sites : Nord, Centre et Sud. La séance de lancement est fixée au 8 décembre 2026.
+
+Noé Besson coordonne la mise en route côté Clairrive. La première livraison de données est attendue au format CSV le 4 décembre 2026. Les dates sont des jalons prévus, pas la confirmation que les actions ont été réalisées.

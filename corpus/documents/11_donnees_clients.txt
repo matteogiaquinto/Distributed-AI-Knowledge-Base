@@ -1,0 +1,6 @@
+Document : Données clients et export
+Statut : En vigueur | Révision : 2026-11-01
+
+Rive stocke les relevés transmis par le client, le nom des sites et les comptes des utilisateurs autorisés. Clairrive n'a pas besoin de numéros de carte bancaire pour afficher les tableaux de bord. Les clients ne doivent pas ajouter de données de santé dans les champs de commentaire.
+
+Un client administrateur peut demander un export CSV depuis les paramètres du compte. Les relevés du site y figurent avec leur date et leur unité. Pour une demande de suppression, l'équipe opérations vérifie l'identité du demandeur et transmet le dossier à la direction.

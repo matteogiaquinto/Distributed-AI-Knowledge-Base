@@ -1,0 +1,6 @@
+Document : Frais professionnels et remboursement
+Statut : En vigueur | Révision : 2026-09-15
+
+Pour les déplacements professionnels autorisés en Suisse, Clairrive rembourse le billet de transport public en deuxième classe sur présentation du justificatif. Un repas pris lors d'un déplacement d'une journée peut être remboursé jusqu'à 25 CHF, justificatif compris.
+
+La note de frais est transmise à operations@clairrive.example au plus tard le cinquième jour ouvré du mois suivant. Les achats de matériel informatique suivent la procédure d'achat, pas cette procédure de repas.

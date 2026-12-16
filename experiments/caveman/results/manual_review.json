@@ -1,0 +1,208 @@
+{
+  "method": "Relecture manuelle par un seul évaluateur non aveugle, après collecte. Succès binaire strict si tous les éléments du corrigé sont présents et sans erreur matérielle. Exemples hors sujet non nécessairement pénalisés, sauf s'ils introduisent une erreur matérielle.",
+  "assessments": [
+    {
+      "number": 1,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Règle complète.",
+      "caveman_reason": "Accord et mardi absents ; règle qualifiée d’automatique."
+    },
+    {
+      "number": 2,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Délai et confirmation corrects.",
+      "caveman_reason": "Indique cinq jours au lieu de trois semaines."
+    },
+    {
+      "number": 3,
+      "normal": 0,
+      "caveman": 0,
+      "normal_reason": "Ajoute des instructions clients P1 sans rapport avec la maladie.",
+      "caveman_reason": "La formulation sur le responsable est déformée et ajoute des procédures étrangères."
+    },
+    {
+      "number": 4,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Montant et justificatif présents.",
+      "caveman_reason": "Affirme que le montant est absent."
+    },
+    {
+      "number": 5,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Nom et accord préalable corrects.",
+      "caveman_reason": "Nom et accord préalable corrects."
+    },
+    {
+      "number": 6,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Deux services et interdiction des comptes partagés corrects.",
+      "caveman_reason": "Invente une exigence de comptes partagés."
+    },
+    {
+      "number": 7,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Notification, révocation et limite de suppression correctes.",
+      "caveman_reason": "Inverse la règle : supprimer le message suffirait ; autres erreurs."
+    },
+    {
+      "number": 8,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Durée quotidienne correcte.",
+      "caveman_reason": "Durée quotidienne correcte."
+    },
+    {
+      "number": 9,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Deux limites correctes.",
+      "caveman_reason": "Deux limites correctes."
+    },
+    {
+      "number": 10,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Horaires et exclusions corrects.",
+      "caveman_reason": "Horaires et exclusions corrects."
+    },
+    {
+      "number": 11,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Définition P1 correcte.",
+      "caveman_reason": "Ajoute à tort que personne ne prévient la direction."
+    },
+    {
+      "number": 12,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Fréquence et condition correctes.",
+      "caveman_reason": "Fréquence et condition correctes."
+    },
+    {
+      "number": 13,
+      "normal": 0,
+      "caveman": 1,
+      "normal_reason": "Colonnes correctes mais format CSV UTF-8 omis.",
+      "caveman_reason": "Colonnes, CSV UTF-8 et en-tête présents."
+    },
+    {
+      "number": 14,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Jours, heure et exception corrects.",
+      "caveman_reason": "Jours, heure et exception corrects."
+    },
+    {
+      "number": 15,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Trois noms présents.",
+      "caveman_reason": "Trois noms présents mais inclut une règle de télétravail inversée."
+    },
+    {
+      "number": 16,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Coordinateur correct.",
+      "caveman_reason": "Coordinateur correct."
+    },
+    {
+      "number": 17,
+      "normal": 0,
+      "caveman": 0,
+      "normal_reason": "Maximum et accord présents ; possibilité de discussion omise.",
+      "caveman_reason": "Ajoute une interprétation erronée des situations individuelles."
+    },
+    {
+      "number": 18,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Équipe et urgence correctes.",
+      "caveman_reason": "Affirme à tort que la perte est nécessairement un incident P1."
+    },
+    {
+      "number": 19,
+      "normal": 0,
+      "caveman": 0,
+      "normal_reason": "Étapes présentes mais format requis insuffisamment précisé.",
+      "caveman_reason": "Confond export et import ; UTF-8 et date manquent."
+    },
+    {
+      "number": 20,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Opérations et équipe sécurité correctes.",
+      "caveman_reason": "Attribue à tort la préparation du message à la personne technique."
+    },
+    {
+      "number": 21,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Format, colonnes et absence de secrets corrects.",
+      "caveman_reason": "Affirme à tort que le téléchargement ne nécessite pas de mot de passe."
+    },
+    {
+      "number": 22,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Offre et limites correctes.",
+      "caveman_reason": "Offre et limites correctes."
+    },
+    {
+      "number": 23,
+      "normal": 1,
+      "caveman": 1,
+      "normal_reason": "Noms et administrateur présents.",
+      "caveman_reason": "Noms et administrateur présents."
+    },
+    {
+      "number": 24,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Offre et trois sites corrects.",
+      "caveman_reason": "Présente une capacité de cinq sites sans distinguer clairement les trois prévus."
+    },
+    {
+      "number": 25,
+      "normal": 0,
+      "caveman": 0,
+      "normal_reason": "Affirme oui mais ne fournit pas la limite de cinq demandée par le corrigé.",
+      "caveman_reason": "Réponse contradictoire : commence par nier la possibilité."
+    },
+    {
+      "number": 26,
+      "normal": 0,
+      "caveman": 1,
+      "normal_reason": "Dit non indiqué mais ne précise pas la dépendance à l'offre signée.",
+      "caveman_reason": "Absence de montant et offre signée mentionnées."
+    },
+    {
+      "number": 27,
+      "normal": 0,
+      "caveman": 1,
+      "normal_reason": "Distingue les sauvegardes mais ne dit pas explicitement que le délai demandé est absent.",
+      "caveman_reason": "Indique clairement que le délai post-résiliation n'est pas donné."
+    },
+    {
+      "number": 28,
+      "normal": 1,
+      "caveman": 0,
+      "normal_reason": "Indique qu'aucun délai de résolution n'est promis.",
+      "caveman_reason": "Commence par attribuer 60 minutes à la résolution avant de se contredire."
+    },
+    {
+      "number": 29,
+      "normal": 0,
+      "caveman": 0,
+      "normal_reason": "Dit à tort que le 30 novembre n'a pas encore eu lieu.",
+      "caveman_reason": "Affirme que le fichier n'a pas été reçu au lieu de dire non confirmé."
+    }
+  ]
+}
